@@ -1,65 +1,181 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-05T02:02:15.910609+00:00",
-  "listingCount": 19,
-  "itemCount": 11,
+  "updatedAt": "2026-12-05T10:33:19.089573+00:00",
+  "listingCount": 20,
+  "itemCount": 12,
   "items": [
     {
-      "name": "래더 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
+      "name": "래더 이스트룬",
+      "category": "룬",
+      "listingCount": 3,
       "price": {
         "currency": "P",
-        "min": 800,
-        "median": 800,
-        "max": 800
+        "min": 410,
+        "median": 410,
+        "max": 410
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "하하히히호호",
-        "함성(야만용사 전용)"
+        "쌀쌀"
       ],
       "samples": [
         {
-          "name": "래더 거대 부적",
-          "category": "부적",
+          "name": "래더 이스트룬",
+          "category": "룬",
           "server": "악군",
           "status": "",
-          "quantity": 1,
-          "priceP": 800,
-          "unitPriceP": 800,
+          "quantity": 2,
+          "priceP": 410,
+          "unitPriceP": 410,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 이스트룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 36,
+          "priceP": 410,
+          "unitPriceP": 410,
           "options": [
             {
-              "label": "함성(야만용사 전용)",
-              "value": "1"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
+              "label": "쌀쌀",
+              "value": "289"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=638024"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=635080"
         },
         {
-          "name": "래더 거대 부적",
-          "category": "부적",
+          "name": "래더 이스트룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 36,
+          "priceP": 410,
+          "unitPriceP": 410,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 눈보라 포 발리스타",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 200,
+        "median": 200,
+        "max": 200
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "LYSS",
+        "공격 속도%",
+        "대상 빙결",
+        "민첩",
+        "방어력",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
+        "피해%"
+      ],
+      "samples": [
+        {
+          "name": "래더 눈보라 포 발리스타",
+          "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 800,
-          "unitPriceP": 800,
+          "priceP": 200,
+          "unitPriceP": 200,
           "options": [
             {
-              "label": "함성(야만용사 전용)",
-              "value": "1"
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "방어력",
+              "value": "111"
+            },
+            {
+              "label": "공격 속도%",
+              "value": "80"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "32"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "196"
+            },
+            {
+              "label": "대상 빙결",
+              "value": "3"
+            },
+            {
+              "label": "민첩",
+              "value": "35"
+            },
+            {
+              "label": "LYSS",
+              "value": "43"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641561"
+        },
+        {
+          "name": "래더 눈보라 포 발리스타",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 200,
+          "unitPriceP": 200,
+          "options": [
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "방어력",
+              "value": "111"
+            },
+            {
+              "label": "공격 속도%",
+              "value": "80"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "32"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "196"
+            },
+            {
+              "label": "대상 빙결",
+              "value": "3"
+            },
+            {
+              "label": "민첩",
+              "value": "35"
             }
           ],
           "url": null
@@ -68,532 +184,210 @@
     },
     {
       "name": "래더 반지",
-      "category": "무기",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 750,
-        "median": 750,
-        "max": 750
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "마나",
-        "모든 저항",
-        "생명력",
-        "시전 속도%",
-        "인장: 무기력(충전 기술)",
-        "하하히히호호"
-      ],
-      "samples": [
-        {
-          "name": "래더 반지",
-          "category": "무기",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 750,
-          "unitPriceP": 750,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "생명력",
-              "value": "24"
-            },
-            {
-              "label": "마나",
-              "value": "3"
-            },
-            {
-              "label": "모든 저항",
-              "value": "5"
-            },
-            {
-              "label": "인장: 무기력(충전 기술)",
-              "value": "4"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=590794"
-        },
-        {
-          "name": "래더 반지",
-          "category": "무기",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 750,
-          "unitPriceP": 750,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "생명력",
-              "value": "24"
-            },
-            {
-              "label": "마나",
-              "value": "3"
-            },
-            {
-              "label": "모든 저항",
-              "value": "5"
-            },
-            {
-              "label": "인장: 무기력(충전 기술)",
-              "value": "4"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 써클릿",
       "category": "기타",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 400,
-        "median": 400,
-        "max": 400
+        "min": 25000,
+        "median": 25000,
+        "max": 25000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "5.",
-        "하하히히호호",
-        "화염 기술(원소술사 전용)"
-      ],
-      "samples": [
-        {
-          "name": "래더 써클릿",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 2,
-          "priceP": 400,
-          "unitPriceP": 400,
-          "options": [
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=595270"
-        },
-        {
-          "name": "래더 써클릿",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 2,
-          "priceP": 400,
-          "unitPriceP": 400,
-          "options": [
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 워 부츠",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 3000,
-        "median": 3000,
-        "max": 3000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "달리기/걷기 속도%",
-        "밥밥순",
-        "번개 저항%",
-        "화염 저항%"
-      ],
-      "samples": [
-        {
-          "name": "래더 워 부츠",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "30"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "40"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "35"
-            },
-            {
-              "label": "밥밥순",
-              "value": "56"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=638121"
-        },
-        {
-          "name": "래더 워 부츠",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "30"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "40"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "35"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 조드룬",
-      "category": "무기",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 6200,
-        "median": 6200,
-        "max": 6200
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "0.",
-        "5.",
-        "거래 상대방",
-        "다음",
-        "달리기/걷기 속도%",
+        "4.",
+        "GentleM",
+        "냉기 저항%",
         "독 저항%",
-        "마나",
-        "모든 저항",
-        "밥밥순",
+        "명중률",
         "번개 저항%",
-        "생명력",
-        "시전 속도%",
-        "인장: 무기력(충전 기술)",
-        "총 방어력",
-        "최대 번개 피해",
-        "최소 번개 피해",
-        "타격 회복 속도%",
-        "피해 감소",
-        "하하히히호호",
-        "함성(야만용사 전용)",
-        "화염 기술(원소술사 전용)",
+        "적중당 마나 훔침%",
+        "적중당 생명력 훔침%",
         "화염 저항%"
       ],
       "samples": [
         {
-          "name": "래더 조드룬",
-          "category": "무기",
+          "name": "래더 반지",
+          "category": "기타",
           "server": "악군",
-          "status": "거래완료",
+          "status": "",
           "quantity": 1,
-          "priceP": 6200,
-          "unitPriceP": 6200,
+          "priceP": 25000,
+          "unitPriceP": 25000,
           "options": [
             {
-              "label": "다음",
+              "label": "적중당 마나 훔침%",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "94"
+            },
+            {
+              "label": "독 저항%",
+              "value": "17"
+            },
+            {
+              "label": "번개 저항%",
+              "value": "8"
+            },
+            {
+              "label": "냉기 저항%",
+              "value": "8"
+            },
+            {
+              "label": "화염 저항%",
+              "value": "8"
+            },
+            {
+              "label": "GentleM",
+              "value": "80"
+            },
+            {
+              "label": "4.",
+              "value": "90"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640412"
+        },
+        {
+          "name": "래더 반지",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 25000,
+          "unitPriceP": 25000,
+          "options": [
+            {
+              "label": "적중당 마나 훔침%",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "94"
+            },
+            {
+              "label": "독 저항%",
+              "value": "17"
+            },
+            {
+              "label": "번개 저항%",
+              "value": "8"
+            },
+            {
+              "label": "냉기 저항%",
+              "value": "8"
+            },
+            {
+              "label": "화염 저항%",
+              "value": "8"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 불사조(방패)",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 24000,
+        "median": 24000,
+        "max": 24000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "다빠",
+        "원거리 공격 방어력",
+        "장착 시 속죄 오라 적용",
+        "총 방어력",
+        "피해%",
+        "화염 흡수"
+      ],
+      "samples": [
+        {
+          "name": "래더 불사조(방패)",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 24000,
+          "unitPriceP": 24000,
+          "options": [
+            {
+              "label": "장착 시 속죄 오라 적용",
+              "value": "12"
+            },
+            {
+              "label": "피해%",
+              "value": "398"
+            },
+            {
+              "label": "원거리 공격 방어력",
+              "value": "376"
+            },
+            {
+              "label": "화염 흡수",
               "value": "20"
             },
             {
-              "label": "거래 상대방",
-              "value": "1"
+              "label": "총 방어력",
+              "value": "148"
             },
             {
-              "label": "0.",
-              "value": "00"
-            },
-            {
-              "label": "함성(야만용사 전용)",
-              "value": "1"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
+              "label": "다빠",
+              "value": "60"
             },
             {
               "label": "5.",
               "value": "00"
-            },
-            {
-              "label": "총 방어력",
-              "value": "121"
-            },
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
-            },
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "생명력",
-              "value": "24"
-            },
-            {
-              "label": "마나",
-              "value": "3"
-            },
-            {
-              "label": "모든 저항",
-              "value": "5"
-            },
-            {
-              "label": "인장: 무기력(충전 기술)",
-              "value": "4"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "5"
-            },
-            {
-              "label": "최소 번개 피해",
-              "value": "1"
-            },
-            {
-              "label": "최대 번개 피해",
-              "value": "65"
-            },
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "30"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "40"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "35"
-            },
-            {
-              "label": "밥밥순",
-              "value": "56"
-            },
-            {
-              "label": "독 저항%",
-              "value": "23"
-            },
-            {
-              "label": "피해 감소",
-              "value": "9"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641556"
         },
         {
-          "name": "래더 조드룬",
-          "category": "무기",
+          "name": "래더 불사조(방패)",
+          "category": "기타",
           "server": "악군",
-          "status": "거래완료",
+          "status": "",
           "quantity": 1,
-          "priceP": 6200,
-          "unitPriceP": 6200,
+          "priceP": 24000,
+          "unitPriceP": 24000,
           "options": [
             {
-              "label": "거래 상대방",
-              "value": "1"
+              "label": "장착 시 속죄 오라 적용",
+              "value": "12"
             },
             {
-              "label": "0.",
-              "value": "00"
+              "label": "피해%",
+              "value": "398"
             },
             {
-              "label": "함성(야만용사 전용)",
-              "value": "1"
+              "label": "원거리 공격 방어력",
+              "value": "376"
             },
             {
-              "label": "하하히히호호",
-              "value": "77"
-            },
-            {
-              "label": "5.",
-              "value": "00"
+              "label": "화염 흡수",
+              "value": "20"
             },
             {
               "label": "총 방어력",
-              "value": "121"
-            },
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
-            },
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "생명력",
-              "value": "24"
-            },
-            {
-              "label": "마나",
-              "value": "3"
-            },
-            {
-              "label": "모든 저항",
-              "value": "5"
-            },
-            {
-              "label": "인장: 무기력(충전 기술)",
-              "value": "4"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "5"
-            },
-            {
-              "label": "최소 번개 피해",
-              "value": "1"
-            },
-            {
-              "label": "최대 번개 피해",
-              "value": "65"
-            },
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "30"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "40"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "35"
-            },
-            {
-              "label": "밥밥순",
-              "value": "56"
-            },
-            {
-              "label": "독 저항%",
-              "value": "23"
-            },
-            {
-              "label": "피해 감소",
-              "value": "9"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=638024"
-        }
-      ]
-    },
-    {
-      "name": "래더 코로니트",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 400,
-        "median": 400,
-        "max": 400
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "하하히히호호",
-        "화염 기술(원소술사 전용)"
-      ],
-      "samples": [
-        {
-          "name": "래더 코로니트",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 3,
-          "priceP": 400,
-          "unitPriceP": 400,
-          "options": [
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=595257"
-        },
-        {
-          "name": "래더 코로니트",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 3,
-          "priceP": 400,
-          "unitPriceP": 400,
-          "options": [
-            {
-              "label": "화염 기술(원소술사 전용)",
-              "value": "3"
+              "value": "148"
             }
           ],
           "url": null
@@ -601,60 +395,114 @@
       ]
     },
     {
-      "name": "래더 할리퀸 관모 샤코",
+      "name": "래더 신중한 진노 불탄 문헌",
       "category": "기타",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 400,
-        "median": 400,
-        "max": 400
+        "min": 1000,
+        "median": 1000,
+        "max": 1000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "총 방어력",
-        "하하히히호호"
+        "모든 저항",
+        "방어력%",
+        "오염된 자 소환(악마술사 전용)",
+        "적 처치 시 생명력 회복",
+        "지윤지",
+        "화염 고리(악마술사 전용)",
+        "화염 파도(악마술사 전용)",
+        "활력"
       ],
       "samples": [
         {
-          "name": "래더 할리퀸 관모 샤코",
+          "name": "래더 신중한 진노 불탄 문헌",
           "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 400,
-          "unitPriceP": 400,
+          "priceP": 1000,
+          "unitPriceP": 1000,
           "options": [
             {
-              "label": "총 방어력",
-              "value": "121"
+              "label": "화염 파도(악마술사 전용)",
+              "value": "1"
             },
             {
-              "label": "하하히히호호",
-              "value": "77"
+              "label": "화염 고리(악마술사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "오염된 자 소환(악마술사 전용)",
+              "value": "3"
+            },
+            {
+              "label": "방어력%",
+              "value": "170"
+            },
+            {
+              "label": "활력",
+              "value": "10"
+            },
+            {
+              "label": "모든 저항",
+              "value": "24"
+            },
+            {
+              "label": "적 처치 시 생명력 회복",
+              "value": "4"
+            },
+            {
+              "label": "지윤지",
+              "value": "57"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=637727"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641558"
         },
         {
-          "name": "래더 할리퀸 관모 샤코",
+          "name": "래더 신중한 진노 불탄 문헌",
           "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 400,
-          "unitPriceP": 400,
+          "priceP": 1000,
+          "unitPriceP": 1000,
           "options": [
             {
-              "label": "총 방어력",
-              "value": "121"
+              "label": "화염 파도(악마술사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "화염 고리(악마술사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "오염된 자 소환(악마술사 전용)",
+              "value": "3"
+            },
+            {
+              "label": "방어력%",
+              "value": "170"
+            },
+            {
+              "label": "활력",
+              "value": "10"
+            },
+            {
+              "label": "모든 저항",
+              "value": "24"
+            },
+            {
+              "label": "적 처치 시 생명력 회복",
+              "value": "4"
             }
           ],
           "url": null
@@ -662,78 +510,69 @@
       ]
     },
     {
-      "name": "스탠 작은 부적",
+      "name": "래더 지옥의 횃불(아마)",
       "category": "부적",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 1500,
-        "median": 1500,
-        "max": 1500
+        "min": 19500,
+        "median": 19500,
+        "max": 19500
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "최대 번개 피해",
-        "최소 번개 피해",
-        "타격 회복 속도%",
-        "하하히히호호"
+        "모든 능력치",
+        "모든 저항",
+        "스근하노"
       ],
       "samples": [
         {
-          "name": "스탠 작은 부적",
+          "name": "래더 지옥의 횃불(아마)",
           "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 1500,
-          "unitPriceP": 1500,
+          "priceP": 19500,
+          "unitPriceP": 19500,
           "options": [
             {
-              "label": "타격 회복 속도%",
-              "value": "5"
+              "label": "모든 능력치",
+              "value": "20"
             },
             {
-              "label": "최소 번개 피해",
-              "value": "1"
+              "label": "모든 저항",
+              "value": "20"
             },
             {
-              "label": "최대 번개 피해",
-              "value": "65"
-            },
-            {
-              "label": "하하히히호호",
-              "value": "77"
+              "label": "스근하노",
+              "value": "71"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=463150"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640369"
         },
         {
-          "name": "스탠 작은 부적",
+          "name": "래더 지옥의 횃불(아마)",
           "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 1500,
-          "unitPriceP": 1500,
+          "priceP": 19500,
+          "unitPriceP": 19500,
           "options": [
             {
-              "label": "타격 회복 속도%",
-              "value": "5"
+              "label": "모든 능력치",
+              "value": "20"
             },
             {
-              "label": "최소 번개 피해",
-              "value": "1"
-            },
-            {
-              "label": "최대 번개 피해",
-              "value": "65"
+              "label": "모든 저항",
+              "value": "20"
             }
           ],
           "url": null
@@ -741,39 +580,142 @@
       ]
     },
     {
-      "name": "래더 자연의 평화",
+      "name": "스탠 지옥의 횃불(팔라)",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 2000,
+        "median": 2000,
+        "max": 2000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "뉴진스화이팅",
+        "모든 능력치",
+        "모든 저항"
+      ],
+      "samples": [
+        {
+          "name": "스탠 지옥의 횃불(팔라)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "모든 능력치",
+              "value": "17"
+            },
+            {
+              "label": "모든 저항",
+              "value": "20"
+            },
+            {
+              "label": "뉴진스화이팅",
+              "value": "117"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641557"
+        },
+        {
+          "name": "스탠 지옥의 횃불(팔라)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "모든 능력치",
+              "value": "17"
+            },
+            {
+              "label": "모든 저항",
+              "value": "20"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 거미 그물띠 스파이더웹 새시",
       "category": "기타",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 130,
-        "median": 130,
-        "max": 130
+        "min": 600,
+        "median": 600,
+        "max": 600
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [],
+      "samples": [
+        {
+          "name": "래더 거미 그물띠 스파이더웹 새시",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 600,
+          "unitPriceP": 600,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 그리폰의 눈 다이어뎀",
+      "category": "기타",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 1200,
+        "median": 1200,
+        "max": 1200
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "독 저항%",
-        "피해 감소"
+        "방어력",
+        "번개 기술 피해%",
+        "적의 번개 저항-%"
       ],
       "samples": [
         {
-          "name": "래더 자연의 평화",
+          "name": "래더 그리폰의 눈 다이어뎀",
           "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 130,
-          "unitPriceP": 130,
+          "priceP": 1200,
+          "unitPriceP": 1200,
           "options": [
             {
-              "label": "독 저항%",
-              "value": "23"
+              "label": "적의 번개 저항-%",
+              "value": "15"
             },
             {
-              "label": "피해 감소",
-              "value": "9"
+              "label": "번개 기술 피해%",
+              "value": "13"
+            },
+            {
+              "label": "방어력",
+              "value": "165"
             }
           ],
           "url": null
@@ -781,53 +723,53 @@
       ]
     },
     {
-      "name": "래더 조드룬",
+      "name": "래더 반지",
       "category": "룬워드",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 6200,
-        "median": 6200,
-        "max": 6200
+        "min": 25000,
+        "median": 25000,
+        "max": 25000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "0.",
+        "4.",
         "5.",
-        "거래 상대방",
+        "GentleM",
+        "공격 속도%",
+        "냉기 저항%",
         "다음",
-        "달리기/걷기 속도%",
+        "대상 빙결",
         "독 저항%",
         "디아블로",
-        "마나",
+        "명중률",
+        "모든 능력치",
         "모든 저항",
-        "밥밥순",
+        "민첩",
+        "방어력",
         "번개 저항%",
-        "생명력",
-        "시전 속도%",
-        "인장: 무기력(충전 기술)",
+        "스근하노",
+        "적중당 마나 훔침%",
+        "적중당 생명력 훔침%",
         "지금 시작하면, 멤버십 PLUS",
-        "총 방어력",
-        "최대 번개 피해",
-        "최소 번개 피해",
-        "타격 회복 속도%",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
         "플레이디아 디아블로",
-        "하하히히호호",
-        "함성(야만용사 전용)",
-        "화염 기술(원소술사 전용)",
+        "피해%",
         "화염 저항%"
       ],
       "samples": [
         {
-          "name": "래더 조드룬",
+          "name": "래더 반지",
           "category": "룬워드",
           "server": "악군",
           "status": "거래완료",
           "quantity": 1,
-          "priceP": 6200,
-          "unitPriceP": 6200,
+          "priceP": 25000,
+          "unitPriceP": 25000,
           "options": [
             {
               "label": "지금 시작하면, 멤버십 PLUS",
@@ -846,84 +788,84 @@
               "value": "20"
             },
             {
-              "label": "거래 상대방",
-              "value": "1"
+              "label": "적중당 마나 훔침%",
+              "value": "5"
             },
             {
-              "label": "0.",
-              "value": "00"
+              "label": "적중당 생명력 훔침%",
+              "value": "3"
             },
             {
-              "label": "함성(야만용사 전용)",
-              "value": "1"
+              "label": "명중률",
+              "value": "94"
             },
             {
-              "label": "하하히히호호",
-              "value": "77"
+              "label": "독 저항%",
+              "value": "17"
+            },
+            {
+              "label": "번개 저항%",
+              "value": "8"
+            },
+            {
+              "label": "냉기 저항%",
+              "value": "8"
+            },
+            {
+              "label": "화염 저항%",
+              "value": "8"
+            },
+            {
+              "label": "GentleM",
+              "value": "80"
+            },
+            {
+              "label": "4.",
+              "value": "90"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "20"
+            },
+            {
+              "label": "모든 저항",
+              "value": "20"
+            },
+            {
+              "label": "스근하노",
+              "value": "71"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "총 방어력",
-              "value": "121"
+              "label": "피해%",
+              "value": "195"
             },
             {
-              "label": "화염 기술(원소술사 전용)",
+              "label": "방어력",
+              "value": "111"
+            },
+            {
+              "label": "공격 속도%",
+              "value": "80"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "32"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "196"
+            },
+            {
+              "label": "대상 빙결",
               "value": "3"
             },
             {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "생명력",
-              "value": "24"
-            },
-            {
-              "label": "마나",
-              "value": "3"
-            },
-            {
-              "label": "모든 저항",
-              "value": "5"
-            },
-            {
-              "label": "인장: 무기력(충전 기술)",
-              "value": "4"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "5"
-            },
-            {
-              "label": "최소 번개 피해",
-              "value": "1"
-            },
-            {
-              "label": "최대 번개 피해",
-              "value": "65"
-            },
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "30"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "40"
-            },
-            {
-              "label": "번개 저항%",
+              "label": "민첩",
               "value": "35"
-            },
-            {
-              "label": "밥밥순",
-              "value": "56"
-            },
-            {
-              "label": "독 저항%",
-              "value": "23"
             }
           ],
           "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
@@ -931,29 +873,189 @@
       ]
     },
     {
-      "name": "래더 조드룬",
+      "name": "래더 반지",
       "category": "룬",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 6200,
-        "median": 6200,
-        "max": 6200
+        "min": 25000,
+        "median": 25000,
+        "max": 25000
       },
       "servers": [
         "악군"
       ],
-      "optionLabels": [],
+      "optionLabels": [
+        "4.",
+        "5.",
+        "GentleM",
+        "LYSS",
+        "공격 속도%",
+        "냉기 저항%",
+        "다음",
+        "대상 빙결",
+        "독 저항%",
+        "명중률",
+        "모든 능력치",
+        "모든 저항",
+        "민첩",
+        "방어력",
+        "번개 저항%",
+        "스근하노",
+        "적중당 마나 훔침%",
+        "적중당 생명력 훔침%",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
+        "피해%",
+        "화염 저항%"
+      ],
       "samples": [
         {
-          "name": "래더 조드룬",
+          "name": "래더 반지",
           "category": "룬",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 1,
+          "priceP": 25000,
+          "unitPriceP": 25000,
+          "options": [
+            {
+              "label": "다음",
+              "value": "20"
+            },
+            {
+              "label": "적중당 마나 훔침%",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "94"
+            },
+            {
+              "label": "독 저항%",
+              "value": "17"
+            },
+            {
+              "label": "번개 저항%",
+              "value": "8"
+            },
+            {
+              "label": "냉기 저항%",
+              "value": "8"
+            },
+            {
+              "label": "화염 저항%",
+              "value": "8"
+            },
+            {
+              "label": "GentleM",
+              "value": "80"
+            },
+            {
+              "label": "4.",
+              "value": "90"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "20"
+            },
+            {
+              "label": "모든 저항",
+              "value": "20"
+            },
+            {
+              "label": "스근하노",
+              "value": "71"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "방어력",
+              "value": "111"
+            },
+            {
+              "label": "공격 속도%",
+              "value": "80"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "32"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "196"
+            },
+            {
+              "label": "대상 빙결",
+              "value": "3"
+            },
+            {
+              "label": "민첩",
+              "value": "35"
+            },
+            {
+              "label": "LYSS",
+              "value": "43"
+            },
+            {
+              "label": "명중률",
+              "value": "244"
+            },
+            {
+              "label": "민첩",
+              "value": "20"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
+        }
+      ]
+    },
+    {
+      "name": "래더 칠흑 서리",
+      "category": "기타",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 1000,
+        "median": 1000,
+        "max": 1000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "명중률",
+        "민첩"
+      ],
+      "samples": [
+        {
+          "name": "래더 칠흑 서리",
+          "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 6200,
-          "unitPriceP": 6200,
-          "options": [],
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "명중률",
+              "value": "244"
+            },
+            {
+              "label": "민첩",
+              "value": "20"
+            }
+          ],
           "url": null
         }
       ]
