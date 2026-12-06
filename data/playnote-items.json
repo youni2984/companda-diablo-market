@@ -1,33 +1,123 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-06T00:55:21.399354+00:00",
-  "listingCount": 20,
-  "itemCount": 9,
+  "updatedAt": "2026-12-06T08:46:05.719088+00:00",
+  "listingCount": 21,
+  "itemCount": 10,
   "items": [
     {
-      "name": "래더 거대 부적",
-      "category": "부적",
-      "listingCount": 6,
+      "name": "래더 베르룬",
+      "category": "룬",
+      "listingCount": 5,
       "price": {
         "currency": "P",
-        "min": 1000,
-        "median": 1000,
-        "max": 2000
+        "min": 8300,
+        "median": 8400,
+        "max": 8400
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "#기괴참/기괴달려참/기괴",
-        "#악마피참",
         "5.",
-        "기괴 기술(악마술사)",
-        "다란",
-        "달리기/걷기 속도%",
+        "suyun",
+        "예정"
+      ],
+      "samples": [
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 8300,
+          "unitPriceP": 8300,
+          "options": [
+            {
+              "label": "suyun",
+              "value": "453"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=646641"
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 8300,
+          "unitPriceP": 8300,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 8400,
+          "unitPriceP": 8400,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 53,
+          "priceP": 8400,
+          "unitPriceP": 8400,
+          "options": [
+            {
+              "label": "예정",
+              "value": "408"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=555772"
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 53,
+          "priceP": 8400,
+          "unitPriceP": 8400,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 거대 부적",
+      "category": "부적",
+      "listingCount": 4,
+      "price": {
+        "currency": "P",
+        "min": 600,
+        "median": 1650,
+        "max": 2700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "냉기 기술(원소술사 전용)",
+        "번개 기술(원소술사 전용)",
         "생명력",
-        "악마 기술(악마술사)",
-        "혼돈 기술(악마술사)"
+        "홤동"
       ],
       "samples": [
         {
@@ -35,49 +125,45 @@
           "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 17,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "quantity": 1,
+          "priceP": 600,
+          "unitPriceP": 600,
           "options": [
             {
-              "label": "악마 기술(악마술사)",
+              "label": "냉기 기술(원소술사 전용)",
               "value": "1"
             },
             {
               "label": "생명력",
-              "value": "20"
+              "value": "24"
             },
             {
-              "label": "#악마피참",
-              "value": "20"
-            },
-            {
-              "label": "다란",
-              "value": "464"
+              "label": "홤동",
+              "value": "65"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640116"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640652"
         },
         {
           "name": "래더 거대 부적",
           "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 17,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "quantity": 1,
+          "priceP": 600,
+          "unitPriceP": 600,
           "options": [
             {
-              "label": "악마 기술(악마술사)",
+              "label": "냉기 기술(원소술사 전용)",
               "value": "1"
             },
             {
               "label": "생명력",
-              "value": "20"
+              "value": "24"
             }
           ],
           "url": null
@@ -87,89 +173,45 @@
           "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 22,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "quantity": 1,
+          "priceP": 2700,
+          "unitPriceP": 2700,
           "options": [
             {
-              "label": "혼돈 기술(악마술사)",
+              "label": "번개 기술(원소술사 전용)",
               "value": "1"
             },
             {
-              "label": "다란",
-              "value": "464"
+              "label": "생명력",
+              "value": "28"
+            },
+            {
+              "label": "홤동",
+              "value": "65"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=609641"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=634278"
         },
         {
           "name": "래더 거대 부적",
           "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 22,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "quantity": 1,
+          "priceP": 2700,
+          "unitPriceP": 2700,
           "options": [
             {
-              "label": "혼돈 기술(악마술사)",
-              "value": "1"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 11,
-          "priceP": 2000,
-          "unitPriceP": 2000,
-          "options": [
-            {
-              "label": "기괴 기술(악마술사)",
+              "label": "번개 기술(원소술사 전용)",
               "value": "1"
             },
             {
-              "label": "달리기/걷기 속도%",
-              "value": "7"
-            },
-            {
-              "label": "#기괴참/기괴달려참/기괴",
-              "value": "7"
-            },
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=609593"
-        },
-        {
-          "name": "래더 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 11,
-          "priceP": 2000,
-          "unitPriceP": 2000,
-          "options": [
-            {
-              "label": "기괴 기술(악마술사)",
-              "value": "1"
-            },
-            {
-              "label": "달리기/걷기 속도%",
-              "value": "7"
+              "label": "생명력",
+              "value": "28"
             }
           ],
           "url": null
@@ -177,9 +219,352 @@
       ]
     },
     {
-      "name": "래더 거미 그물띠 스파이더웹 새시",
+      "name": "래더 써클릿",
       "category": "기타",
       "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 30000,
+        "median": 30000,
+        "max": 30000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "깍/",
+        "생명력",
+        "시전 속도%",
+        "푸우푸우"
+      ],
+      "samples": [
+        {
+          "name": "래더 써클릿",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "31"
+            },
+            {
+              "label": "깍/",
+              "value": "38"
+            },
+            {
+              "label": "푸우푸우",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=632083"
+        },
+        {
+          "name": "래더 써클릿",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "31"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 콜로서스 불즈",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 500,
+        "median": 500,
+        "max": 500
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "육춘팔",
+        "홈 있음(소켓)"
+      ],
+      "samples": [
+        {
+          "name": "래더 콜로서스 불즈",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "육춘팔",
+              "value": "74"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=636824"
+        },
+        {
+          "name": "래더 콜로서스 불즈",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 티아라",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 30000,
+        "median": 30000,
+        "max": 30000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "모든 저항",
+        "생명력",
+        "시전 속도%",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
+        "최소 피해",
+        "푸우푸우"
+      ],
+      "samples": [
+        {
+          "name": "래더 티아라",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "39"
+            },
+            {
+              "label": "모든 저항",
+              "value": "12"
+            },
+            {
+              "label": "최소 피해",
+              "value": "4"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "6"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "29"
+            },
+            {
+              "label": "푸우푸우",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=633014"
+        },
+        {
+          "name": "래더 티아라",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "39"
+            },
+            {
+              "label": "모든 저항",
+              "value": "12"
+            },
+            {
+              "label": "최소 피해",
+              "value": "4"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "6"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "29"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 마라의 만화경",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1200,
+        "median": 1200,
+        "max": 1200
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "달벵이",
+        "모든 저항"
+      ],
+      "samples": [
+        {
+          "name": "스탠 마라의 만화경",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 2,
+          "priceP": 1200,
+          "unitPriceP": 1200,
+          "options": [
+            {
+              "label": "모든 저항",
+              "value": "29"
+            },
+            {
+              "label": "달벵이",
+              "value": "148"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=37925"
+        },
+        {
+          "name": "스탠 마라의 만화경",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 2,
+          "priceP": 1200,
+          "unitPriceP": 1200,
+          "options": [
+            {
+              "label": "모든 저항",
+              "value": "29"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 독사마술사의 가죽 서펀트스킨 아머",
+      "category": "기타",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 700,
+        "median": 700,
+        "max": 700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "마법 피해 감소",
+        "모든 저항"
+      ],
+      "samples": [
+        {
+          "name": "래더 독사마술사의 가죽 서펀트스킨 아머",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "모든 저항",
+              "value": "34"
+            },
+            {
+              "label": "마법 피해 감소",
+              "value": "9"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 마라의 만화경",
+      "category": "기타",
+      "listingCount": 1,
       "price": {
         "currency": "P",
         "min": 1300,
@@ -190,74 +575,6 @@
         "악군"
       ],
       "optionLabels": [
-        "#스웹",
-        "5.",
-        "다란",
-        "방어력%"
-      ],
-      "samples": [
-        {
-          "name": "래더 거미 그물띠 스파이더웹 새시",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 15,
-          "priceP": 1300,
-          "unitPriceP": 1300,
-          "options": [
-            {
-              "label": "방어력%",
-              "value": "110"
-            },
-            {
-              "label": "#스웹",
-              "value": "110"
-            },
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641918"
-        },
-        {
-          "name": "래더 거미 그물띠 스파이더웹 새시",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 15,
-          "priceP": 1300,
-          "unitPriceP": 1300,
-          "options": [
-            {
-              "label": "방어력%",
-              "value": "110"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 마라의 만화경",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 3000,
-        "median": 3000,
-        "max": 3000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다란",
         "모든 저항"
       ],
       "samples": [
@@ -266,292 +583,13 @@
           "category": "기타",
           "server": "악군",
           "status": "",
-          "quantity": 3,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "모든 저항",
-              "value": "29"
-            },
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=639996"
-        },
-        {
-          "name": "래더 마라의 만화경",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 3,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "모든 저항",
-              "value": "29"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 망울 스월링 크리스탈",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 100,
-        "median": 100,
-        "max": 100
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다란"
-      ],
-      "samples": [
-        {
-          "name": "래더 망울 스월링 크리스탈",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 10,
-          "priceP": 100,
-          "unitPriceP": 100,
-          "options": [
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641923"
-        },
-        {
-          "name": "래더 망울 스월링 크리스탈",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 10,
-          "priceP": 100,
-          "unitPriceP": 100,
-          "options": [],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 새로워진 뼈의 분쇄 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 50000,
-        "median": 50000,
-        "max": 50000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다란",
-        "마나",
-        "마법 아이템 발견 확률%",
-        "받는 물리 피해%",
-        "타격 회복 속도%",
-        "패힛",
-        "피감",
-        "피해",
-        "피해 감소",
-        "피해%"
-      ],
-      "samples": [
-        {
-          "name": "래더 새로워진 뼈의 분쇄 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
           "quantity": 1,
-          "priceP": 50000,
-          "unitPriceP": 50000,
+          "priceP": 1300,
+          "unitPriceP": 1300,
           "options": [
-            {
-              "label": "받는 물리 피해%",
-              "value": "10"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "20"
-            },
-            {
-              "label": "피해%",
-              "value": "94"
-            },
-            {
-              "label": "마나",
-              "value": "74"
-            },
-            {
-              "label": "피해 감소",
-              "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
-            },
-            {
-              "label": "피해",
-              "value": "20"
-            },
-            {
-              "label": "패힛",
-              "value": "74"
-            },
-            {
-              "label": "마나",
-              "value": "10"
-            },
-            {
-              "label": "피감",
-              "value": "25"
-            },
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=614464"
-        },
-        {
-          "name": "래더 새로워진 뼈의 분쇄 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 50000,
-          "unitPriceP": 50000,
-          "options": [
-            {
-              "label": "받는 물리 피해%",
-              "value": "10"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "20"
-            },
-            {
-              "label": "피해%",
-              "value": "94"
-            },
-            {
-              "label": "마나",
-              "value": "74"
-            },
-            {
-              "label": "피해 감소",
-              "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 세이크리드 타아지",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 4000,
-        "median": 4000,
-        "max": 4000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다란",
-        "모든 저항",
-        "총 방어력",
-        "홈 있음(소켓)"
-      ],
-      "samples": [
-        {
-          "name": "래더 세이크리드 타아지",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 2,
-          "priceP": 4000,
-          "unitPriceP": 4000,
-          "options": [
-            {
-              "label": "총 방어력",
-              "value": "128"
-            },
             {
               "label": "모든 저항",
-              "value": "45"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "4"
-            },
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640075"
-        },
-        {
-          "name": "래더 세이크리드 타아지",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 2,
-          "priceP": 4000,
-          "unitPriceP": 4000,
-          "options": [
-            {
-              "label": "총 방어력",
-              "value": "128"
-            },
-            {
-              "label": "모든 저항",
-              "value": "45"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "4"
+              "value": "25"
             }
           ],
           "url": null
@@ -559,102 +597,49 @@
       ]
     },
     {
-      "name": "래더 잠복하는 칠흑의 천공 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 2000,
-        "median": 2000,
-        "max": 2000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다란"
-      ],
-      "samples": [
-        {
-          "name": "래더 잠복하는 칠흑의 천공 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 30,
-          "priceP": 2000,
-          "unitPriceP": 2000,
-          "options": [
-            {
-              "label": "다란",
-              "value": "464"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=623290"
-        },
-        {
-          "name": "래더 잠복하는 칠흑의 천공 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 30,
-          "priceP": 2000,
-          "unitPriceP": 2000,
-          "options": [],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 망울 스월링 크리스탈",
+      "name": "래더 써클릿",
       "category": "룬워드",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 100,
-        "median": 100,
-        "max": 100
+        "min": 30000,
+        "median": 30000,
+        "max": 30000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "#스웹",
-        "#악마피참",
+        "0.",
         "5.",
-        "다란",
+        "suyun",
+        "거래 상대방",
+        "깍/",
+        "냉기 기술(원소술사 전용)",
         "다음",
         "디아블로",
-        "마나",
-        "마법 아이템 발견 확률%",
         "모든 저항",
-        "받는 물리 피해%",
-        "방어력%",
         "생명력",
-        "악마 기술(악마술사)",
+        "시전 속도%",
+        "육춘팔",
         "지금 시작하면, 멤버십 PLUS",
-        "총 방어력",
-        "타격 회복 속도%",
-        "패힛",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
+        "최소 피해",
+        "푸우푸우",
         "플레이디아 디아블로",
-        "피해",
-        "피해 감소",
-        "피해%",
-        "홈 있음(소켓)"
+        "홈 있음(소켓)",
+        "홤동"
       ],
       "samples": [
         {
-          "name": "래더 망울 스월링 크리스탈",
+          "name": "래더 써클릿",
           "category": "룬워드",
           "server": "악군",
           "status": "거래완료",
-          "quantity": 10,
-          "priceP": 100,
-          "unitPriceP": 100,
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
           "options": [
             {
               "label": "지금 시작하면, 멤버십 PLUS",
@@ -673,84 +658,84 @@
               "value": "20"
             },
             {
-              "label": "다란",
-              "value": "464"
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "31"
+            },
+            {
+              "label": "깍/",
+              "value": "38"
+            },
+            {
+              "label": "푸우푸우",
+              "value": "62"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "방어력%",
-              "value": "110"
-            },
-            {
-              "label": "#스웹",
-              "value": "110"
-            },
-            {
-              "label": "악마 기술(악마술사)",
-              "value": "1"
-            },
-            {
               "label": "생명력",
-              "value": "20"
-            },
-            {
-              "label": "#악마피참",
-              "value": "20"
-            },
-            {
-              "label": "총 방어력",
-              "value": "128"
+              "value": "39"
             },
             {
               "label": "모든 저항",
-              "value": "45"
+              "value": "12"
+            },
+            {
+              "label": "최소 피해",
+              "value": "4"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "6"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "29"
             },
             {
               "label": "홈 있음(소켓)",
               "value": "4"
             },
             {
-              "label": "모든 저항",
-              "value": "29"
-            },
-            {
-              "label": "받는 물리 피해%",
-              "value": "10"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "20"
-            },
-            {
-              "label": "피해%",
-              "value": "94"
-            },
-            {
-              "label": "마나",
+              "label": "육춘팔",
               "value": "74"
             },
             {
-              "label": "피해 감소",
-              "value": "10"
+              "label": "냉기 기술(원소술사 전용)",
+              "value": "1"
             },
             {
-              "label": "마법 아이템 발견 확률%",
+              "label": "생명력",
+              "value": "24"
+            },
+            {
+              "label": "홤동",
+              "value": "65"
+            },
+            {
+              "label": "suyun",
+              "value": "453"
+            },
+            {
+              "label": "모든 저항",
               "value": "25"
             },
             {
-              "label": "피해",
-              "value": "20"
+              "label": "거래 상대방",
+              "value": "1"
             },
             {
-              "label": "패힛",
-              "value": "74"
+              "label": "0.",
+              "value": "00"
             },
             {
-              "label": "마나",
-              "value": "10"
+              "label": "모든 저항",
+              "value": "34"
             }
           ],
           "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
@@ -758,147 +743,144 @@
       ]
     },
     {
-      "name": "래더 망울 스월링 크리스탈",
+      "name": "래더 써클릿",
       "category": "부적",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 100,
-        "median": 100,
-        "max": 100
+        "min": 30000,
+        "median": 30000,
+        "max": 30000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
-        "#스웹",
-        "#악마피참",
+        "0.",
         "5.",
-        "기괴 기술(악마술사)",
-        "다란",
+        "suyun",
+        "거래 상대방",
+        "깍/",
+        "냉기 기술(원소술사 전용)",
         "다음",
-        "마나",
-        "마법 아이템 발견 확률%",
+        "마법 피해 감소",
         "모든 저항",
-        "받는 물리 피해%",
-        "방어력%",
+        "번개 기술(원소술사 전용)",
         "생명력",
-        "악마 기술(악마술사)",
-        "총 방어력",
-        "타격 회복 속도%",
-        "패힛",
-        "피감",
-        "피해",
-        "피해 감소",
-        "피해%",
-        "혼돈 기술(악마술사)",
-        "홈 있음(소켓)"
+        "시전 속도%",
+        "육춘팔",
+        "최대 냉기 피해",
+        "최소 냉기 피해",
+        "최소 피해",
+        "푸우푸우",
+        "홈 있음(소켓)",
+        "홤동"
       ],
       "samples": [
         {
-          "name": "래더 망울 스월링 크리스탈",
+          "name": "래더 써클릿",
           "category": "부적",
           "server": "악군",
           "status": "거래완료",
-          "quantity": 10,
-          "priceP": 100,
-          "unitPriceP": 100,
+          "quantity": 1,
+          "priceP": 30000,
+          "unitPriceP": 30000,
           "options": [
             {
               "label": "다음",
               "value": "20"
             },
             {
-              "label": "다란",
-              "value": "464"
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "31"
+            },
+            {
+              "label": "깍/",
+              "value": "38"
+            },
+            {
+              "label": "푸우푸우",
+              "value": "62"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "방어력%",
-              "value": "110"
-            },
-            {
-              "label": "#스웹",
-              "value": "110"
-            },
-            {
-              "label": "악마 기술(악마술사)",
-              "value": "1"
-            },
-            {
               "label": "생명력",
-              "value": "20"
-            },
-            {
-              "label": "#악마피참",
-              "value": "20"
-            },
-            {
-              "label": "총 방어력",
-              "value": "128"
+              "value": "39"
             },
             {
               "label": "모든 저항",
-              "value": "45"
+              "value": "12"
+            },
+            {
+              "label": "최소 피해",
+              "value": "4"
+            },
+            {
+              "label": "최소 냉기 피해",
+              "value": "6"
+            },
+            {
+              "label": "최대 냉기 피해",
+              "value": "29"
             },
             {
               "label": "홈 있음(소켓)",
               "value": "4"
             },
             {
+              "label": "육춘팔",
+              "value": "74"
+            },
+            {
+              "label": "냉기 기술(원소술사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "24"
+            },
+            {
+              "label": "홤동",
+              "value": "65"
+            },
+            {
+              "label": "suyun",
+              "value": "453"
+            },
+            {
               "label": "모든 저항",
-              "value": "29"
-            },
-            {
-              "label": "받는 물리 피해%",
-              "value": "10"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "20"
-            },
-            {
-              "label": "피해%",
-              "value": "94"
-            },
-            {
-              "label": "마나",
-              "value": "74"
-            },
-            {
-              "label": "피해 감소",
-              "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
               "value": "25"
             },
             {
-              "label": "피해",
-              "value": "20"
-            },
-            {
-              "label": "패힛",
-              "value": "74"
-            },
-            {
-              "label": "마나",
-              "value": "10"
-            },
-            {
-              "label": "피감",
-              "value": "25"
-            },
-            {
-              "label": "혼돈 기술(악마술사)",
+              "label": "거래 상대방",
               "value": "1"
             },
             {
-              "label": "기괴 기술(악마술사)",
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "모든 저항",
+              "value": "34"
+            },
+            {
+              "label": "마법 피해 감소",
+              "value": "9"
+            },
+            {
+              "label": "번개 기술(원소술사 전용)",
               "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "28"
             }
           ],
           "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
