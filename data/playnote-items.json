@@ -1,65 +1,225 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-09T18:50:41.556955+00:00",
-  "listingCount": 16,
-  "itemCount": 8,
+  "updatedAt": "2026-12-10T08:13:49.975906+00:00",
+  "listingCount": 23,
+  "itemCount": 12,
   "items": [
     {
-      "name": "래더 고스트 스피어",
-      "category": "기타",
-      "listingCount": 2,
+      "name": "래더 오움룬",
+      "category": "룬",
+      "listingCount": 3,
       "price": {
         "currency": "P",
-        "min": 800,
-        "median": 800,
-        "max": 800
+        "min": 950,
+        "median": 950,
+        "max": 950
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "둥지",
-        "홈 있음(소켓)"
+        "suyun"
       ],
       "samples": [
         {
-          "name": "래더 고스트 스피어",
-          "category": "기타",
+          "name": "래더 오움룬",
+          "category": "룬",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 800,
-          "unitPriceP": 800,
+          "priceP": 950,
+          "unitPriceP": 950,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 오움룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 39,
+          "priceP": 950,
+          "unitPriceP": 950,
           "options": [
             {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            },
-            {
-              "label": "둥지",
-              "value": "69"
+              "label": "suyun",
+              "value": "455"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664022"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=663831"
         },
         {
-          "name": "래더 고스트 스피어",
+          "name": "래더 오움룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 39,
+          "priceP": 950,
+          "unitPriceP": 950,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 조드룬",
+      "category": "룬",
+      "listingCount": 3,
+      "price": {
+        "currency": "P",
+        "min": 3800,
+        "median": 3800,
+        "max": 3800
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "에이아이셀러"
+      ],
+      "samples": [
+        {
+          "name": "스탠 조드룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 3,
+          "priceP": 3800,
+          "unitPriceP": 3800,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "스탠 조드룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 4,
+          "priceP": 3800,
+          "unitPriceP": 3800,
+          "options": [
+            {
+              "label": "에이아이셀러",
+              "value": "37"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640820"
+        },
+        {
+          "name": "스탠 조드룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 4,
+          "priceP": 3800,
+          "unitPriceP": 3800,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 감시자의 천둥 주얼",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 700,
+        "median": 700,
+        "max": 700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "경험치 획득량%",
+        "괴물에게서 얻는 금화%",
+        "마법 아이템 발견 확률%",
+        "번개 기술 피해%",
+        "적의 번개 저항-%",
+        "쥬겔파파"
+      ],
+      "samples": [
+        {
+          "name": "래더 감시자의 천둥 주얼",
           "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 800,
-          "unitPriceP": 800,
+          "priceP": 700,
+          "unitPriceP": 700,
           "options": [
             {
-              "label": "홈 있음(소켓)",
-              "value": "5"
+              "label": "번개 기술 피해%",
+              "value": "7"
+            },
+            {
+              "label": "적의 번개 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "34"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "33"
+            },
+            {
+              "label": "쥬겔파파",
+              "value": "45"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=668840"
+        },
+        {
+          "name": "래더 감시자의 천둥 주얼",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "번개 기술 피해%",
+              "value": "7"
+            },
+            {
+              "label": "적의 번개 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "34"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "33"
             }
           ],
           "url": null
@@ -67,78 +227,60 @@
       ]
     },
     {
-      "name": "래더 모래폭풍의 여로 스캐럽쉘 부츠",
-      "category": "기타",
+      "name": "래더 거대 부적",
+      "category": "부적",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 3000,
-        "median": 3000,
-        "max": 3000
+        "min": 150,
+        "median": 150,
+        "max": 150
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "독 저항%",
-        "둥지",
-        "방어력%",
-        "활력"
+        "꿀벌",
+        "활과 쇠뇌 기술(아마존 전용)"
       ],
       "samples": [
         {
-          "name": "래더 모래폭풍의 여로 스캐럽쉘 부츠",
-          "category": "기타",
+          "name": "래더 거대 부적",
+          "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
+          "priceP": 150,
+          "unitPriceP": 150,
           "options": [
             {
-              "label": "방어력%",
-              "value": "158"
+              "label": "활과 쇠뇌 기술(아마존 전용)",
+              "value": "1"
             },
             {
-              "label": "활력",
-              "value": "12"
-            },
-            {
-              "label": "독 저항%",
-              "value": "70"
-            },
-            {
-              "label": "둥지",
-              "value": "69"
+              "label": "꿀벌",
+              "value": "92"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664441"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640851"
         },
         {
-          "name": "래더 모래폭풍의 여로 스캐럽쉘 부츠",
-          "category": "기타",
+          "name": "래더 거대 부적",
+          "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
+          "priceP": 150,
+          "unitPriceP": 150,
           "options": [
             {
-              "label": "방어력%",
-              "value": "158"
-            },
-            {
-              "label": "활력",
-              "value": "12"
-            },
-            {
-              "label": "독 저항%",
-              "value": "70"
+              "label": "활과 쇠뇌 기술(아마존 전용)",
+              "value": "1"
             }
           ],
           "url": null
@@ -146,7 +288,7 @@
       ]
     },
     {
-      "name": "래더 안수",
+      "name": "래더 불카토스의 악몽",
       "category": "기타",
       "listingCount": 2,
       "price": {
@@ -160,35 +302,35 @@
       ],
       "optionLabels": [
         "5.",
-        "둥지"
+        "꿀벌"
       ],
       "samples": [
         {
-          "name": "래더 안수",
+          "name": "래더 불카토스의 악몽",
           "category": "기타",
           "server": "악군",
           "status": "",
-          "quantity": 1,
+          "quantity": 2,
           "priceP": 100,
           "unitPriceP": 100,
           "options": [
             {
-              "label": "둥지",
-              "value": "69"
+              "label": "꿀벌",
+              "value": "92"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664010"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=639906"
         },
         {
-          "name": "래더 안수",
+          "name": "래더 불카토스의 악몽",
           "category": "기타",
           "server": "악군",
           "status": "",
-          "quantity": 1,
+          "quantity": 2,
           "priceP": 100,
           "unitPriceP": 100,
           "options": [],
@@ -197,207 +339,7 @@
       ]
     },
     {
-      "name": "래더 오팔맥 반지",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 3000,
-        "median": 3000,
-        "max": 3000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "냉기 기술 피해%",
-        "둥지",
-        "모든 저항%",
-        "적 처치 시 마나 회복",
-        "적 처치 시 생명력 회복"
-      ],
-      "samples": [
-        {
-          "name": "래더 오팔맥 반지",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "모든 저항%",
-              "value": "8"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "1"
-            },
-            {
-              "label": "적 처치 시 생명력 회복",
-              "value": "3"
-            },
-            {
-              "label": "냉기 기술 피해%",
-              "value": "5"
-            },
-            {
-              "label": "둥지",
-              "value": "69"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664053"
-        },
-        {
-          "name": "래더 오팔맥 반지",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "모든 저항%",
-              "value": "8"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "1"
-            },
-            {
-              "label": "적 처치 시 생명력 회복",
-              "value": "3"
-            },
-            {
-              "label": "냉기 기술 피해%",
-              "value": "5"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 잠복하는 추위의 파열 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 300,
-        "median": 300,
-        "max": 300
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "냉기 저항-%",
-        "둥지"
-      ],
-      "samples": [
-        {
-          "name": "래더 잠복하는 추위의 파열 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "냉기 저항-%",
-              "value": "76"
-            },
-            {
-              "label": "둥지",
-              "value": "69"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664028"
-        },
-        {
-          "name": "래더 잠복하는 추위의 파열 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "냉기 저항-%",
-              "value": "76"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 참룬",
-      "category": "룬",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 2200,
-        "median": 2200,
-        "max": 2200
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "둥지"
-      ],
-      "samples": [
-        {
-          "name": "래더 참룬",
-          "category": "룬",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 2200,
-          "unitPriceP": 2200,
-          "options": [
-            {
-              "label": "둥지",
-              "value": "69"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664061"
-        },
-        {
-          "name": "래더 참룬",
-          "category": "룬",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 2200,
-          "unitPriceP": 2200,
-          "options": [],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 콜로서스 불즈",
+      "name": "래더 워루스크의 끝",
       "category": "기타",
       "listingCount": 2,
       "price": {
@@ -411,12 +353,11 @@
       ],
       "optionLabels": [
         "5.",
-        "둥지",
-        "홈 있음(소켓)"
+        "꿀벌"
       ],
       "samples": [
         {
-          "name": "래더 콜로서스 불즈",
+          "name": "래더 워루스크의 끝",
           "category": "기타",
           "server": "악군",
           "status": "",
@@ -425,32 +366,93 @@
           "unitPriceP": 500,
           "options": [
             {
-              "label": "홈 있음(소켓)",
-              "value": "4"
-            },
-            {
-              "label": "둥지",
-              "value": "69"
+              "label": "꿀벌",
+              "value": "92"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=664404"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=639911"
         },
         {
-          "name": "래더 콜로서스 불즈",
+          "name": "래더 워루스크의 끝",
           "category": "기타",
           "server": "악군",
           "status": "",
           "quantity": 1,
           "priceP": 500,
           "unitPriceP": 500,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 지옥의 횃불(소서)",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1300,
+        "median": 1300,
+        "max": 1300
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "모든 능력치",
+        "모든 저항",
+        "쥬겔파파"
+      ],
+      "samples": [
+        {
+          "name": "래더 지옥의 횃불(소서)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1300,
+          "unitPriceP": 1300,
           "options": [
             {
-              "label": "홈 있음(소켓)",
-              "value": "4"
+              "label": "모든 능력치",
+              "value": "11"
+            },
+            {
+              "label": "모든 저항",
+              "value": "18"
+            },
+            {
+              "label": "쥬겔파파",
+              "value": "45"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=668723"
+        },
+        {
+          "name": "래더 지옥의 횃불(소서)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1300,
+          "unitPriceP": 1300,
+          "options": [
+            {
+              "label": "모든 능력치",
+              "value": "11"
+            },
+            {
+              "label": "모든 저항",
+              "value": "18"
             }
           ],
           "url": null
@@ -458,53 +460,507 @@
       ]
     },
     {
-      "name": "스탠 최상급 자수정",
+      "name": "래더 천둥일격 메이트리어컬 재벌린",
       "category": "기타",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 2000,
-        "median": 2000,
-        "max": 2000
+        "min": 200,
+        "median": 200,
+        "max": 200
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "둥지"
+        "꿀벌",
+        "투창과 창 기술(아마존 전용)",
+        "피해%"
       ],
       "samples": [
         {
-          "name": "스탠 최상급 자수정",
+          "name": "래더 천둥일격 메이트리어컬 재벌린",
           "category": "기타",
           "server": "악군",
           "status": "",
-          "quantity": 100,
-          "priceP": 2000,
-          "unitPriceP": 2000,
+          "quantity": 1,
+          "priceP": 200,
+          "unitPriceP": 200,
           "options": [
             {
-              "label": "둥지",
-              "value": "69"
+              "label": "투창과 창 기술(아마존 전용)",
+              "value": "3"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "꿀벌",
+              "value": "92"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=665795"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641495"
         },
         {
-          "name": "스탠 최상급 자수정",
+          "name": "래더 천둥일격 메이트리어컬 재벌린",
           "category": "기타",
           "server": "악군",
           "status": "",
-          "quantity": 100,
-          "priceP": 2000,
-          "unitPriceP": 2000,
-          "options": [],
+          "quantity": 1,
+          "priceP": 200,
+          "unitPriceP": 200,
+          "options": [
+            {
+              "label": "투창과 창 기술(아마존 전용)",
+              "value": "3"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            }
+          ],
           "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 크리스탈 소드",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 100,
+        "median": 100,
+        "max": 100
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "꿀벌",
+        "명중률",
+        "홈 있음(소켓)"
+      ],
+      "samples": [
+        {
+          "name": "래더 크리스탈 소드",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 100,
+          "unitPriceP": 100,
+          "options": [
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "명중률",
+              "value": "1"
+            },
+            {
+              "label": "꿀벌",
+              "value": "92"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641983"
+        },
+        {
+          "name": "래더 크리스탈 소드",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 100,
+          "unitPriceP": 100,
+          "options": [
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "명중률",
+              "value": "1"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 감시자의 천둥 주얼",
+      "category": "룬워드",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 700,
+        "median": 700,
+        "max": 700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "0.",
+        "5.",
+        "suyun",
+        "거래 상대방",
+        "경험치 획득량%",
+        "괴물에게서 얻는 금화%",
+        "꿀벌",
+        "다음",
+        "디아블로",
+        "마법 아이템 발견 확률%",
+        "명중률",
+        "모든 능력치",
+        "모든 저항",
+        "번개 기술 피해%",
+        "에이아이셀러",
+        "옵션",
+        "적의 번개 저항-%",
+        "쥬겔파파",
+        "지금 시작하면, 멤버십 PLUS",
+        "투창과 창 기술(아마존 전용)",
+        "플레이디아 디아블로",
+        "피해%",
+        "홈 있음(소켓)",
+        "활과 쇠뇌 기술(아마존 전용)"
+      ],
+      "samples": [
+        {
+          "name": "래더 감시자의 천둥 주얼",
+          "category": "룬워드",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "지금 시작하면, 멤버십 PLUS",
+              "value": "1"
+            },
+            {
+              "label": "플레이디아 디아블로",
+              "value": "2"
+            },
+            {
+              "label": "디아블로",
+              "value": "2"
+            },
+            {
+              "label": "다음",
+              "value": "20"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "7"
+            },
+            {
+              "label": "적의 번개 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "34"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "33"
+            },
+            {
+              "label": "쥬겔파파",
+              "value": "45"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "11"
+            },
+            {
+              "label": "모든 저항",
+              "value": "18"
+            },
+            {
+              "label": "거래 상대방",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "에이아이셀러",
+              "value": "37"
+            },
+            {
+              "label": "suyun",
+              "value": "455"
+            },
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "명중률",
+              "value": "1"
+            },
+            {
+              "label": "꿀벌",
+              "value": "92"
+            },
+            {
+              "label": "투창과 창 기술(아마존 전용)",
+              "value": "3"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "활과 쇠뇌 기술(아마존 전용)",
+              "value": "1"
+            },
+            {
+              "label": "옵션",
+              "value": "0"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
+        }
+      ]
+    },
+    {
+      "name": "래더 감시자의 천둥 주얼",
+      "category": "부적",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 700,
+        "median": 700,
+        "max": 700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "0.",
+        "5.",
+        "suyun",
+        "거래 상대방",
+        "경험치 획득량%",
+        "괴물에게서 얻는 금화%",
+        "꿀벌",
+        "다음",
+        "마법 아이템 발견 확률%",
+        "명중률",
+        "모든 능력치",
+        "모든 저항",
+        "번개 기술 피해%",
+        "에이아이셀러",
+        "적의 번개 저항-%",
+        "쥬겔파파",
+        "투창과 창 기술(아마존 전용)",
+        "피해%",
+        "홈 있음(소켓)",
+        "활과 쇠뇌 기술(아마존 전용)"
+      ],
+      "samples": [
+        {
+          "name": "래더 감시자의 천둥 주얼",
+          "category": "부적",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "다음",
+              "value": "20"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "7"
+            },
+            {
+              "label": "적의 번개 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "34"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "33"
+            },
+            {
+              "label": "쥬겔파파",
+              "value": "45"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "11"
+            },
+            {
+              "label": "모든 저항",
+              "value": "18"
+            },
+            {
+              "label": "거래 상대방",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "에이아이셀러",
+              "value": "37"
+            },
+            {
+              "label": "suyun",
+              "value": "455"
+            },
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "명중률",
+              "value": "1"
+            },
+            {
+              "label": "꿀벌",
+              "value": "92"
+            },
+            {
+              "label": "투창과 창 기술(아마존 전용)",
+              "value": "3"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "활과 쇠뇌 기술(아마존 전용)",
+              "value": "1"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
+        }
+      ]
+    },
+    {
+      "name": "스탠 조드룬",
+      "category": "부적",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 3800,
+        "median": 3800,
+        "max": 3800
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "0.",
+        "5.",
+        "suyun",
+        "거래 상대방",
+        "꿀벌",
+        "명중률",
+        "에이아이셀러",
+        "투창과 창 기술(아마존 전용)",
+        "피해%",
+        "홈 있음(소켓)",
+        "활과 쇠뇌 기술(아마존 전용)"
+      ],
+      "samples": [
+        {
+          "name": "스탠 조드룬",
+          "category": "부적",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 3,
+          "priceP": 3800,
+          "unitPriceP": 3800,
+          "options": [
+            {
+              "label": "거래 상대방",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "에이아이셀러",
+              "value": "37"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "suyun",
+              "value": "455"
+            },
+            {
+              "label": "홈 있음(소켓)",
+              "value": "4"
+            },
+            {
+              "label": "명중률",
+              "value": "1"
+            },
+            {
+              "label": "꿀벌",
+              "value": "92"
+            },
+            {
+              "label": "투창과 창 기술(아마존 전용)",
+              "value": "3"
+            },
+            {
+              "label": "피해%",
+              "value": "195"
+            },
+            {
+              "label": "활과 쇠뇌 기술(아마존 전용)",
+              "value": "1"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=640820"
         }
       ]
     }
