@@ -1,152 +1,548 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-14T05:36:41.263156+00:00",
+  "updatedAt": "2026-12-14T23:24:18.410846+00:00",
   "listingCount": 20,
-  "itemCount": 11,
+  "itemCount": 10,
   "items": [
     {
-      "name": "래더 금속 격자",
-      "category": "기타",
-      "listingCount": 2,
+      "name": "래더 베르룬",
+      "category": "룬",
+      "listingCount": 3,
       "price": {
         "currency": "P",
-        "min": 500,
-        "median": 500,
-        "max": 500
+        "min": 5490,
+        "median": 5490,
+        "max": 5490
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "명중률",
+        "suyun"
+      ],
+      "samples": [
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 5490,
+          "unitPriceP": 5490,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 5490,
+          "unitPriceP": 5490,
+          "options": [
+            {
+              "label": "suyun",
+              "value": "457"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=680151"
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 5490,
+          "unitPriceP": 5490,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 래커드 플레이트",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 110,
+        "median": 110,
+        "max": 110
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "나이건",
+        "총 방어력"
+      ],
+      "samples": [
+        {
+          "name": "래더 래커드 플레이트",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 110,
+          "unitPriceP": 110,
+          "options": [
+            {
+              "label": "총 방어력",
+              "value": "676"
+            },
+            {
+              "label": "나이건",
+              "value": "116"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=674827"
+        },
+        {
+          "name": "래더 래커드 플레이트",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 110,
+          "unitPriceP": 110,
+          "options": [
+            {
+              "label": "총 방어력",
+              "value": "676"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 목걸이",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 10000,
+        "median": 10000,
+        "max": 10000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#목걸이 소서광패",
+        "5.",
+        "마나",
+        "마나 재생%",
+        "시전 속도%",
+        "와따따뚜겐",
+        "최대 지구력"
+      ],
+      "samples": [
+        {
+          "name": "래더 목걸이",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 10000,
+          "unitPriceP": 10000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "18"
+            },
+            {
+              "label": "마나",
+              "value": "24"
+            },
+            {
+              "label": "마나 재생%",
+              "value": "5"
+            },
+            {
+              "label": "최대 지구력",
+              "value": "18"
+            },
+            {
+              "label": "#목걸이 소서광패",
+              "value": "18"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=676367"
+        },
+        {
+          "name": "래더 목걸이",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 10000,
+          "unitPriceP": 10000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "18"
+            },
+            {
+              "label": "마나",
+              "value": "24"
+            },
+            {
+              "label": "마나 재생%",
+              "value": "5"
+            },
+            {
+              "label": "최대 지구력",
+              "value": "18"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 베르룬",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 5490,
+        "median": 5490,
+        "max": 5490
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#목걸이 소서광패",
+        "0.",
+        "5.",
+        "suyun",
+        "거래 상대방",
+        "나이건",
+        "다음",
+        "달리는다람쥐",
+        "마나",
+        "마나 재생%",
+        "명중률%",
+        "모든 능력치",
         "모든 저항",
-        "방어력",
-        "에헤이"
+        "시전 속도%",
+        "와따따뚜겐",
+        "자룬",
+        "장착 시 명상 오라 적용",
+        "찰리맨슨",
+        "총 방어력",
+        "최대 지구력",
+        "최소",
+        "출금신청",
+        "치명타",
+        "피해%",
+        "화염 저항-%"
       ],
       "samples": [
         {
-          "name": "래더 금속 격자",
-          "category": "기타",
+          "name": "래더 베르룬",
+          "category": "부적",
           "server": "악군",
-          "status": "",
+          "status": "거래완료",
           "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
+          "priceP": 5490,
+          "unitPriceP": 5490,
           "options": [
             {
-              "label": "명중률",
-              "value": "447"
+              "label": "다음",
+              "value": "20"
             },
             {
-              "label": "방어력",
-              "value": "343"
+              "label": "거래 상대방",
+              "value": "1"
             },
             {
-              "label": "모든 저항",
-              "value": "25"
+              "label": "0.",
+              "value": "00"
             },
             {
-              "label": "에헤이",
-              "value": "106"
+              "label": "suyun",
+              "value": "457"
             },
             {
               "label": "5.",
               "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=668127"
-        },
-        {
-          "name": "래더 금속 격자",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "명중률",
-              "value": "447"
             },
             {
-              "label": "방어력",
-              "value": "343"
+              "label": "화염 저항-%",
+              "value": "10"
+            },
+            {
+              "label": "달리는다람쥐",
+              "value": "114"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "19"
             },
             {
               "label": "모든 저항",
-              "value": "25"
+              "value": "13"
+            },
+            {
+              "label": "찰리맨슨",
+              "value": "96"
+            },
+            {
+              "label": "총 방어력",
+              "value": "676"
+            },
+            {
+              "label": "나이건",
+              "value": "116"
+            },
+            {
+              "label": "최소",
+              "value": "5"
+            },
+            {
+              "label": "자룬",
+              "value": "629"
+            },
+            {
+              "label": "출금신청",
+              "value": "96"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "18"
+            },
+            {
+              "label": "마나",
+              "value": "24"
+            },
+            {
+              "label": "마나 재생%",
+              "value": "5"
+            },
+            {
+              "label": "최대 지구력",
+              "value": "18"
+            },
+            {
+              "label": "#목걸이 소서광패",
+              "value": "18"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
+            },
+            {
+              "label": "장착 시 명상 오라 적용",
+              "value": "17"
+            },
+            {
+              "label": "피해%",
+              "value": "245"
+            },
+            {
+              "label": "명중률%",
+              "value": "199"
             }
           ],
-          "url": null
+          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
+        },
+        {
+          "name": "래더 베르룬",
+          "category": "부적",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 1,
+          "priceP": 5490,
+          "unitPriceP": 5490,
+          "options": [
+            {
+              "label": "거래 상대방",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "suyun",
+              "value": "457"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "화염 저항-%",
+              "value": "10"
+            },
+            {
+              "label": "달리는다람쥐",
+              "value": "114"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "19"
+            },
+            {
+              "label": "모든 저항",
+              "value": "13"
+            },
+            {
+              "label": "찰리맨슨",
+              "value": "96"
+            },
+            {
+              "label": "총 방어력",
+              "value": "676"
+            },
+            {
+              "label": "나이건",
+              "value": "116"
+            },
+            {
+              "label": "최소",
+              "value": "5"
+            },
+            {
+              "label": "자룬",
+              "value": "629"
+            },
+            {
+              "label": "출금신청",
+              "value": "96"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "18"
+            },
+            {
+              "label": "마나",
+              "value": "24"
+            },
+            {
+              "label": "마나 재생%",
+              "value": "5"
+            },
+            {
+              "label": "최대 지구력",
+              "value": "18"
+            },
+            {
+              "label": "#목걸이 소서광패",
+              "value": "18"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
+            },
+            {
+              "label": "장착 시 명상 오라 적용",
+              "value": "17"
+            },
+            {
+              "label": "피해%",
+              "value": "245"
+            },
+            {
+              "label": "명중률%",
+              "value": "199"
+            },
+            {
+              "label": "치명타",
+              "value": "6"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=680151"
         }
       ]
     },
     {
-      "name": "래더 다이어뎀",
-      "category": "기타",
+      "name": "래더 지옥의 횃불(소서)",
+      "category": "부적",
       "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 1000,
-        "median": 1000,
-        "max": 1000
+        "min": 1800,
+        "median": 1800,
+        "max": 1800
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "방어력%",
-        "에헤이",
-        "최대 내구도%"
+        "모든 능력치",
+        "모든 저항",
+        "찰리맨슨"
       ],
       "samples": [
         {
-          "name": "래더 다이어뎀",
-          "category": "기타",
+          "name": "래더 지옥의 횃불(소서)",
+          "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "priceP": 1800,
+          "unitPriceP": 1800,
           "options": [
             {
-              "label": "방어력%",
-              "value": "15"
+              "label": "모든 능력치",
+              "value": "19"
             },
             {
-              "label": "최대 내구도%",
+              "label": "모든 저항",
               "value": "13"
             },
             {
-              "label": "에헤이",
-              "value": "106"
+              "label": "찰리맨슨",
+              "value": "96"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=687757"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=691890"
         },
         {
-          "name": "래더 다이어뎀",
-          "category": "기타",
+          "name": "래더 지옥의 횃불(소서)",
+          "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
+          "priceP": 1800,
+          "unitPriceP": 1800,
           "options": [
             {
-              "label": "방어력%",
-              "value": "15"
+              "label": "모든 능력치",
+              "value": "19"
             },
             {
-              "label": "최대 내구도%",
+              "label": "모든 저항",
               "value": "13"
             }
           ],
@@ -155,8 +551,328 @@
       ]
     },
     {
-      "name": "래더 뱀브레이스",
+      "name": "래더 지옥의 횃불(악마술사)",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 2200,
+        "median": 2200,
+        "max": 2200
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#지옥의 횃불(악마술사)",
+        "5.",
+        "모든 능력치",
+        "모든 저항",
+        "와따따뚜겐"
+      ],
+      "samples": [
+        {
+          "name": "래더 지옥의 횃불(악마술사)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2200,
+          "unitPriceP": 2200,
+          "options": [
+            {
+              "label": "모든 능력치",
+              "value": "16"
+            },
+            {
+              "label": "모든 저항",
+              "value": "11"
+            },
+            {
+              "label": "#지옥의 횃불(악마술사)",
+              "value": "16"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=672837"
+        },
+        {
+          "name": "래더 지옥의 횃불(악마술사)",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2200,
+          "unitPriceP": 2200,
+          "options": [
+            {
+              "label": "모든 능력치",
+              "value": "16"
+            },
+            {
+              "label": "모든 저항",
+              "value": "11"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 통찰",
       "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 6000,
+        "median": 6000,
+        "max": 6000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#통찰 에테 에테콜블 통찰",
+        "5.",
+        "독 피해",
+        "독 피해 지속시간(초)",
+        "마법 아이템 발견 확률%",
+        "메디",
+        "명중률%",
+        "모든 능력치",
+        "시전 속도%",
+        "와따따뚜겐",
+        "장착 시 명상 오라 적용",
+        "적 처치 시 마나 회복",
+        "최대 화염 피해",
+        "최소 피해",
+        "최소 화염 피해",
+        "치명타",
+        "피해%"
+      ],
+      "samples": [
+        {
+          "name": "래더 통찰",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 6000,
+          "unitPriceP": 6000,
+          "options": [
+            {
+              "label": "장착 시 명상 오라 적용",
+              "value": "17"
+            },
+            {
+              "label": "피해%",
+              "value": "245"
+            },
+            {
+              "label": "명중률%",
+              "value": "199"
+            },
+            {
+              "label": "치명타",
+              "value": "6"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "35"
+            },
+            {
+              "label": "최소 피해",
+              "value": "9"
+            },
+            {
+              "label": "최소 화염 피해",
+              "value": "5"
+            },
+            {
+              "label": "최대 화염 피해",
+              "value": "30"
+            },
+            {
+              "label": "독 피해",
+              "value": "75"
+            },
+            {
+              "label": "독 피해 지속시간(초)",
+              "value": "5"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "5"
+            },
+            {
+              "label": "적 처치 시 마나 회복",
+              "value": "2"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "23"
+            },
+            {
+              "label": "#통찰 에테 에테콜블 통찰",
+              "value": "17"
+            },
+            {
+              "label": "메디",
+              "value": "6"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=674747"
+        },
+        {
+          "name": "래더 통찰",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 6000,
+          "unitPriceP": 6000,
+          "options": [
+            {
+              "label": "장착 시 명상 오라 적용",
+              "value": "17"
+            },
+            {
+              "label": "피해%",
+              "value": "245"
+            },
+            {
+              "label": "명중률%",
+              "value": "199"
+            },
+            {
+              "label": "치명타",
+              "value": "6"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "35"
+            },
+            {
+              "label": "최소 피해",
+              "value": "9"
+            },
+            {
+              "label": "최소 화염 피해",
+              "value": "5"
+            },
+            {
+              "label": "최대 화염 피해",
+              "value": "30"
+            },
+            {
+              "label": "독 피해",
+              "value": "75"
+            },
+            {
+              "label": "독 피해 지속시간(초)",
+              "value": "5"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "5"
+            },
+            {
+              "label": "적 처치 시 마나 회복",
+              "value": "2"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "23"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 자룬",
+      "category": "룬",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 2350,
+        "median": 2350,
+        "max": 2350
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "자룬",
+        "최소",
+        "출금신청"
+      ],
+      "samples": [
+        {
+          "name": "스탠 자룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 46,
+          "priceP": 2350,
+          "unitPriceP": 2350,
+          "options": [
+            {
+              "label": "최소",
+              "value": "5"
+            },
+            {
+              "label": "자룬",
+              "value": "629"
+            },
+            {
+              "label": "출금신청",
+              "value": "96"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=691819"
+        },
+        {
+          "name": "스탠 자룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 46,
+          "priceP": 2350,
+          "unitPriceP": 2350,
+          "options": [
+            {
+              "label": "최소",
+              "value": "5"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 잠복하는 불길의 균열 거대 부적",
+      "category": "부적",
       "listingCount": 2,
       "price": {
         "currency": "P",
@@ -169,240 +885,46 @@
       ],
       "optionLabels": [
         "5.",
-        "냉기 저항%",
-        "번개 저항%",
-        "에헤이",
-        "화염 저항%"
+        "달리는다람쥐",
+        "화염 저항-%"
       ],
       "samples": [
         {
-          "name": "래더 뱀브레이스",
-          "category": "기타",
+          "name": "스탠 잠복하는 불길의 균열 거대 부적",
+          "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 1,
+          "quantity": 171,
           "priceP": 2000,
           "unitPriceP": 2000,
           "options": [
             {
-              "label": "냉기 저항%",
-              "value": "6"
+              "label": "화염 저항-%",
+              "value": "10"
             },
             {
-              "label": "번개 저항%",
-              "value": "22"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "14"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
+              "label": "달리는다람쥐",
+              "value": "114"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=666318"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=667847"
         },
         {
-          "name": "래더 뱀브레이스",
-          "category": "기타",
+          "name": "스탠 잠복하는 불길의 균열 거대 부적",
+          "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 1,
+          "quantity": 171,
           "priceP": 2000,
           "unitPriceP": 2000,
           "options": [
             {
-              "label": "냉기 저항%",
-              "value": "6"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "22"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "14"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 볼텍스 쉴드",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 300,
-        "median": 300,
-        "max": 300
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "모든 저항",
-        "에헤이",
-        "홈 있음(소켓)"
-      ],
-      "samples": [
-        {
-          "name": "래더 볼텍스 쉴드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "모든 저항",
-              "value": "42"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "3"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=668754"
-        },
-        {
-          "name": "래더 볼텍스 쉴드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "모든 저항",
-              "value": "42"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "3"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 새로워진 천상의 틈 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 1000,
-        "median": 1000,
-        "max": 1000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "마법 아이템 발견 확률%",
-        "번개 저항-%",
-        "생명력",
-        "에헤이",
-        "적의 번개 저항-%",
-        "타격 회복 속도%",
-        "피해 감소"
-      ],
-      "samples": [
-        {
-          "name": "래더 새로워진 천상의 틈 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "번개 저항-%",
-              "value": "70"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "24"
-            },
-            {
-              "label": "적의 번개 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "생명력",
-              "value": "14"
-            },
-            {
-              "label": "피해 감소",
+              "label": "화염 저항-%",
               "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=675121"
-        },
-        {
-          "name": "래더 새로워진 천상의 틈 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "번개 저항-%",
-              "value": "70"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "24"
-            },
-            {
-              "label": "적의 번개 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "생명력",
-              "value": "14"
-            },
-            {
-              "label": "피해 감소",
-              "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
             }
           ],
           "url": null
@@ -410,303 +932,53 @@
       ]
     },
     {
-      "name": "래더 전쟁 여행자 배틀 부츠",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 1000,
-        "median": 1000,
-        "max": 1000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "마법 아이템 발견 확률%",
-        "에헤이"
-      ],
-      "samples": [
-        {
-          "name": "래더 전쟁 여행자 배틀 부츠",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "48"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=679974"
-        },
-        {
-          "name": "래더 전쟁 여행자 배틀 부츠",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "48"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 주얼",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 1000,
-        "median": 1000,
-        "max": 1000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "공격 속도%",
-        "번개 저항%",
-        "에헤이"
-      ],
-      "samples": [
-        {
-          "name": "래더 주얼",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "공격 속도%",
-              "value": "15"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "29"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=687784"
-        },
-        {
-          "name": "래더 주얼",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "공격 속도%",
-              "value": "15"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "29"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 크리스탈 소드",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 300,
-        "median": 300,
-        "max": 300
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "에헤이",
-        "홈 있음(소켓)"
-      ],
-      "samples": [
-        {
-          "name": "래더 크리스탈 소드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=675099"
-        },
-        {
-          "name": "래더 크리스탈 소드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 페이즈 블레이드",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 200,
-        "median": 200,
-        "max": 200
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "에헤이",
-        "홈 있음(소켓)"
-      ],
-      "samples": [
-        {
-          "name": "래더 페이즈 블레이드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 200,
-          "unitPriceP": 200,
-          "options": [
-            {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=687967"
-        },
-        {
-          "name": "래더 페이즈 블레이드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 200,
-          "unitPriceP": 200,
-          "options": [
-            {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 페이즈 블레이드",
+      "name": "래더 베르룬",
       "category": "룬워드",
       "listingCount": 1,
       "price": {
         "currency": "P",
-        "min": 200,
-        "median": 200,
-        "max": 200
+        "min": 5490,
+        "median": 5490,
+        "max": 5490
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
+        "#목걸이 소서광패",
+        "0.",
         "5.",
-        "공격 속도%",
-        "냉기 저항%",
+        "suyun",
+        "거래 상대방",
+        "나이건",
         "다음",
+        "달리는다람쥐",
         "디아블로",
-        "마법 아이템 발견 확률%",
-        "명중률",
+        "마나",
+        "마나 재생%",
+        "모든 능력치",
         "모든 저항",
-        "방어력",
-        "방어력%",
-        "번개 저항%",
-        "번개 저항-%",
-        "생명력",
-        "에헤이",
-        "적의 번개 저항-%",
+        "시전 속도%",
+        "와따따뚜겐",
+        "자룬",
         "지금 시작하면, 멤버십 PLUS",
-        "최대 내구도%",
-        "타격 회복 속도%",
+        "찰리맨슨",
+        "총 방어력",
+        "최대 지구력",
+        "최소",
+        "출금신청",
         "플레이디아 디아블로",
-        "피해 감소",
-        "홈 있음(소켓)"
+        "화염 저항-%"
       ],
       "samples": [
         {
-          "name": "래더 페이즈 블레이드",
+          "name": "래더 베르룬",
           "category": "룬워드",
           "server": "악군",
           "status": "거래완료",
           "quantity": 1,
-          "priceP": 200,
-          "unitPriceP": 200,
+          "priceP": 5490,
+          "unitPriceP": 5490,
           "options": [
             {
               "label": "지금 시작하면, 멤버십 PLUS",
@@ -725,228 +997,87 @@
               "value": "20"
             },
             {
-              "label": "홈 있음(소켓)",
-              "value": "5"
+              "label": "거래 상대방",
+              "value": "1"
             },
             {
-              "label": "에헤이",
-              "value": "106"
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "suyun",
+              "value": "457"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "공격 속도%",
-              "value": "15"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "29"
-            },
-            {
-              "label": "방어력%",
-              "value": "15"
-            },
-            {
-              "label": "최대 내구도%",
-              "value": "13"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "48"
-            },
-            {
-              "label": "번개 저항-%",
-              "value": "70"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "24"
-            },
-            {
-              "label": "적의 번개 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "생명력",
-              "value": "14"
-            },
-            {
-              "label": "피해 감소",
+              "label": "화염 저항-%",
               "value": "10"
             },
             {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
+              "label": "달리는다람쥐",
+              "value": "114"
+            },
+            {
+              "label": "모든 능력치",
+              "value": "19"
             },
             {
               "label": "모든 저항",
-              "value": "42"
+              "value": "13"
             },
             {
-              "label": "홈 있음(소켓)",
-              "value": "3"
+              "label": "찰리맨슨",
+              "value": "96"
             },
             {
-              "label": "명중률",
-              "value": "447"
+              "label": "총 방어력",
+              "value": "676"
             },
             {
-              "label": "방어력",
-              "value": "343"
+              "label": "나이건",
+              "value": "116"
             },
             {
-              "label": "모든 저항",
-              "value": "25"
+              "label": "최소",
+              "value": "5"
             },
             {
-              "label": "냉기 저항%",
-              "value": "6"
+              "label": "자룬",
+              "value": "629"
+            },
+            {
+              "label": "출금신청",
+              "value": "96"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "18"
+            },
+            {
+              "label": "마나",
+              "value": "24"
+            },
+            {
+              "label": "마나 재생%",
+              "value": "5"
+            },
+            {
+              "label": "최대 지구력",
+              "value": "18"
+            },
+            {
+              "label": "#목걸이 소서광패",
+              "value": "18"
+            },
+            {
+              "label": "와따따뚜겐",
+              "value": "96"
             }
           ],
           "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
-        }
-      ]
-    },
-    {
-      "name": "래더 페이즈 블레이드",
-      "category": "부적",
-      "listingCount": 1,
-      "price": {
-        "currency": "P",
-        "min": 200,
-        "median": 200,
-        "max": 200
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "공격 속도%",
-        "냉기 저항%",
-        "다음",
-        "마법 아이템 발견 확률%",
-        "명중률",
-        "모든 저항",
-        "방어력",
-        "방어력%",
-        "번개 저항%",
-        "번개 저항-%",
-        "생명력",
-        "에헤이",
-        "적의 번개 저항-%",
-        "최대 내구도%",
-        "타격 회복 속도%",
-        "피해 감소",
-        "홈 있음(소켓)",
-        "화염 저항%"
-      ],
-      "samples": [
-        {
-          "name": "래더 페이즈 블레이드",
-          "category": "부적",
-          "server": "악군",
-          "status": "거래완료",
-          "quantity": 1,
-          "priceP": 200,
-          "unitPriceP": 200,
-          "options": [
-            {
-              "label": "다음",
-              "value": "20"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "5"
-            },
-            {
-              "label": "에헤이",
-              "value": "106"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            },
-            {
-              "label": "공격 속도%",
-              "value": "15"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "29"
-            },
-            {
-              "label": "방어력%",
-              "value": "15"
-            },
-            {
-              "label": "최대 내구도%",
-              "value": "13"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "48"
-            },
-            {
-              "label": "번개 저항-%",
-              "value": "70"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "24"
-            },
-            {
-              "label": "적의 번개 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "생명력",
-              "value": "14"
-            },
-            {
-              "label": "피해 감소",
-              "value": "10"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "25"
-            },
-            {
-              "label": "모든 저항",
-              "value": "42"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "3"
-            },
-            {
-              "label": "명중률",
-              "value": "447"
-            },
-            {
-              "label": "방어력",
-              "value": "343"
-            },
-            {
-              "label": "모든 저항",
-              "value": "25"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "6"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "22"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "14"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
         }
       ]
     }
