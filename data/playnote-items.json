@@ -1,17 +1,17 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-20T18:46:53.094625+00:00",
-  "listingCount": 22,
-  "itemCount": 10,
+  "updatedAt": "2026-12-20T22:17:02.931054+00:00",
+  "listingCount": 21,
+  "itemCount": 11,
   "items": [
     {
       "name": "스탠 작은 부적",
       "category": "부적",
-      "listingCount": 5,
+      "listingCount": 3,
       "price": {
         "currency": "P",
-        "min": 1000,
+        "min": 120000,
         "median": 120000,
         "max": 120000
       },
@@ -21,24 +21,24 @@
       "optionLabels": [
         "#곰발지참",
         "0.",
-        "4.",
         "5.",
-        "개=",
-        "꼬모레비",
+        "ksum",
+        "거래 상대방",
         "다음",
-        "마법 아이템 발견 확률%",
+        "덫(어쌔신 전용)",
         "명중률",
-        "명중률%",
+        "모든 저항",
         "방어력%",
-        "붐블리",
+        "번개 기술 피해%",
+        "번개 저항-%",
         "생명력",
         "시전 속도%",
-        "적의 마법 저항-%",
+        "적의 번개 저항-%",
+        "적중당 생명력 훔침%",
+        "정짜윤",
         "쪼아",
-        "총 방어력",
-        "최대 번개 피해",
         "최대 피해",
-        "피해%"
+        "타격 회복 속도%"
       ],
       "samples": [
         {
@@ -79,72 +79,72 @@
               "value": "00"
             },
             {
-              "label": "시전 속도%",
-              "value": "30"
+              "label": "거래 상대방",
+              "value": "1"
             },
             {
-              "label": "피해%",
-              "value": "74"
+              "label": "적의 번개 저항-%",
+              "value": "4"
             },
             {
-              "label": "명중률%",
-              "value": "61"
+              "label": "번개 기술 피해%",
+              "value": "5"
             },
             {
-              "label": "적의 마법 저항-%",
-              "value": "18"
-            },
-            {
-              "label": "방어력%",
-              "value": "156"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "총 방어력",
-              "value": "363"
-            },
-            {
-              "label": "꼬모레비",
-              "value": "16"
-            },
-            {
-              "label": "4.",
-              "value": "80"
-            },
-            {
-              "label": "개=",
-              "value": "300"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
+              "label": "정짜윤",
+              "value": "72"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "최대 번개 피해",
-              "value": "70"
+              "label": "ksum",
+              "value": "117"
             },
             {
               "label": "시전 속도%",
-              "value": "28"
+              "value": "20"
             },
             {
-              "label": "피해%",
-              "value": "79"
+              "label": "최대 피해",
+              "value": "5"
             },
             {
-              "label": "명중률%",
-              "value": "63"
+              "label": "적중당 생명력 훔침%",
+              "value": "7"
             },
             {
-              "label": "적의 마법 저항-%",
-              "value": "12"
+              "label": "방어력%",
+              "value": "67"
+            },
+            {
+              "label": "모든 저항",
+              "value": "7"
+            },
+            {
+              "label": "덫(어쌔신 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "37"
+            },
+            {
+              "label": "번개 저항-%",
+              "value": "70"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "15"
+            },
+            {
+              "label": "생명력",
+              "value": "57"
+            },
+            {
+              "label": "타격 회복 속도%",
+              "value": "22"
             }
           ],
           "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
@@ -208,662 +208,11 @@
             }
           ],
           "url": null
-        },
-        {
-          "name": "스탠 작은 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "최대 번개 피해",
-              "value": "70"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=684148"
-        },
-        {
-          "name": "스탠 작은 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1000,
-          "unitPriceP": 1000,
-          "options": [
-            {
-              "label": "최대 번개 피해",
-              "value": "70"
-            }
-          ],
-          "url": null
         }
       ]
     },
     {
-      "name": "래더 아르스 둘메피스토스 비술 고서",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 4780,
-        "median": 4780,
-        "max": 4780
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "4.",
-        "꼬모레비",
-        "마법 아이템 발견 확률%",
-        "명중률%",
-        "방어력%",
-        "시전 속도%",
-        "적의 마법 저항-%",
-        "총 방어력",
-        "피해%"
-      ],
-      "samples": [
-        {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 4780,
-          "unitPriceP": 4780,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "30"
-            },
-            {
-              "label": "피해%",
-              "value": "74"
-            },
-            {
-              "label": "명중률%",
-              "value": "61"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "18"
-            },
-            {
-              "label": "방어력%",
-              "value": "156"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "총 방어력",
-              "value": "363"
-            },
-            {
-              "label": "꼬모레비",
-              "value": "16"
-            },
-            {
-              "label": "4.",
-              "value": "80"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=713757"
-        },
-        {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 4780,
-          "unitPriceP": 4780,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "30"
-            },
-            {
-              "label": "피해%",
-              "value": "74"
-            },
-            {
-              "label": "명중률%",
-              "value": "61"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "18"
-            },
-            {
-              "label": "방어력%",
-              "value": "156"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "총 방어력",
-              "value": "363"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 거대 부적",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 500,
-        "median": 500,
-        "max": 500
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "괴물에게서 얻는 금화%",
-        "붐블리",
-        "숙련(야만용사 전용)"
-      ],
-      "samples": [
-        {
-          "name": "스탠 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "숙련(야만용사 전용)",
-              "value": "1"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "40"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=662087"
-        },
-        {
-          "name": "스탠 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "숙련(야만용사 전용)",
-              "value": "1"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "40"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 거인 두개골 본 비지즈",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 500,
-        "median": 500,
-        "max": 500
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "방어력",
-        "붐블리",
-        "총 방어력",
-        "홈 있음(소켓)"
-      ],
-      "samples": [
-        {
-          "name": "스탠 거인 두개골 본 비지즈",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "방어력",
-              "value": "317"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "2"
-            },
-            {
-              "label": "총 방어력",
-              "value": "421"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=607299"
-        },
-        {
-          "name": "스탠 거인 두개골 본 비지즈",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "방어력",
-              "value": "317"
-            },
-            {
-              "label": "홈 있음(소켓)",
-              "value": "2"
-            },
-            {
-              "label": "총 방어력",
-              "value": "421"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 랄룬",
-      "category": "룬",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 300,
-        "median": 300,
-        "max": 300
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "개=",
-        "붐블리"
-      ],
-      "samples": [
-        {
-          "name": "스탠 랄룬",
-          "category": "룬",
-          "server": "악군",
-          "status": "",
-          "quantity": 8,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "개=",
-              "value": "300"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=715191"
-        },
-        {
-          "name": "스탠 랄룬",
-          "category": "룬",
-          "server": "악군",
-          "status": "",
-          "quantity": 8,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 수호자의 불 주얼",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 700,
-        "median": 700,
-        "max": 700
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "경험치 획득량%",
-        "괴물에게서 얻는 금화%",
-        "마법 아이템 발견 확률%",
-        "붐블리",
-        "적의 화염 저항-%",
-        "화염 기술 피해%"
-      ],
-      "samples": [
-        {
-          "name": "스탠 수호자의 불 주얼",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 700,
-          "unitPriceP": 700,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "6"
-            },
-            {
-              "label": "적의 화염 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "경험치 획득량%",
-              "value": "4"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "48"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "24"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=662089"
-        },
-        {
-          "name": "스탠 수호자의 불 주얼",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 700,
-          "unitPriceP": 700,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "6"
-            },
-            {
-              "label": "적의 화염 저항-%",
-              "value": "6"
-            },
-            {
-              "label": "경험치 획득량%",
-              "value": "4"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "48"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "24"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 아르스 둘메피스토스 비술 고서",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 3000,
-        "median": 3000,
-        "max": 3000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "마법 아이템 발견 확률%",
-        "명중률%",
-        "방어력%",
-        "붐블리",
-        "시전 속도%",
-        "적의 마법 저항-%",
-        "피해%"
-      ],
-      "samples": [
-        {
-          "name": "스탠 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "28"
-            },
-            {
-              "label": "피해%",
-              "value": "79"
-            },
-            {
-              "label": "명중률%",
-              "value": "63"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "12"
-            },
-            {
-              "label": "방어력%",
-              "value": "140"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "15"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=682440"
-        },
-        {
-          "name": "스탠 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 3000,
-          "unitPriceP": 3000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "28"
-            },
-            {
-              "label": "피해%",
-              "value": "79"
-            },
-            {
-              "label": "명중률%",
-              "value": "63"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "12"
-            },
-            {
-              "label": "방어력%",
-              "value": "140"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "15"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 지옥파수꾼의 의지 데스 마스크",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 300,
-        "median": 300,
-        "max": 300
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "방어력%",
-        "붐블리",
-        "적 처치 시 마나 회복",
-        "적의 마법 저항-%",
-        "적의 화염 저항-%"
-      ],
-      "samples": [
-        {
-          "name": "스탠 지옥파수꾼의 의지 데스 마스크",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "적의 마법 저항-%",
-              "value": "5"
-            },
-            {
-              "label": "적의 화염 저항-%",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "199"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "4"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=625911"
-        },
-        {
-          "name": "스탠 지옥파수꾼의 의지 데스 마스크",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 300,
-          "unitPriceP": 300,
-          "options": [
-            {
-              "label": "적의 마법 저항-%",
-              "value": "5"
-            },
-            {
-              "label": "적의 화염 저항-%",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "199"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "4"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 치료",
+      "name": "래더 강철의 베일 스파이어드 헬름",
       "category": "기타",
       "listingCount": 2,
       "price": {
@@ -876,17 +225,15 @@
         "악군"
       ],
       "optionLabels": [
-        "#에테데몬헤드작",
         "5.",
-        "독 저항%",
-        "방 독저",
-        "방어력%",
-        "붐블리",
+        "마법 저항%",
+        "받는 피해 감소%",
+        "정짜윤",
         "총 방어력"
       ],
       "samples": [
         {
-          "name": "스탠 치료",
+          "name": "래더 강철의 베일 스파이어드 헬름",
           "category": "기타",
           "server": "악군",
           "status": "",
@@ -895,38 +242,30 @@
           "unitPriceP": 2000,
           "options": [
             {
-              "label": "방어력%",
-              "value": "91"
-            },
-            {
-              "label": "독 저항%",
-              "value": "58"
-            },
-            {
               "label": "총 방어력",
-              "value": "401"
+              "value": "396"
             },
             {
-              "label": "#에테데몬헤드작",
-              "value": "401"
+              "label": "마법 저항%",
+              "value": "36"
             },
             {
-              "label": "방 독저",
-              "value": "58"
+              "label": "받는 피해 감소%",
+              "value": "22"
             },
             {
-              "label": "붐블리",
-              "value": "62"
+              "label": "정짜윤",
+              "value": "72"
             },
             {
               "label": "5.",
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=625918"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=689367"
         },
         {
-          "name": "스탠 치료",
+          "name": "래더 강철의 베일 스파이어드 헬름",
           "category": "기타",
           "server": "악군",
           "status": "",
@@ -935,19 +274,709 @@
           "unitPriceP": 2000,
           "options": [
             {
-              "label": "방어력%",
-              "value": "91"
-            },
-            {
-              "label": "독 저항%",
-              "value": "58"
-            },
-            {
               "label": "총 방어력",
-              "value": "401"
+              "value": "396"
+            },
+            {
+              "label": "마법 저항%",
+              "value": "36"
+            },
+            {
+              "label": "받는 피해 감소%",
+              "value": "22"
             }
           ],
           "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 거대 부적",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1000,
+        "median": 1000,
+        "max": 1000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "덫(어쌔신 전용)",
+        "생명력",
+        "정짜윤"
+      ],
+      "samples": [
+        {
+          "name": "래더 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "덫(어쌔신 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "37"
+            },
+            {
+              "label": "정짜윤",
+              "value": "72"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=713029"
+        },
+        {
+          "name": "래더 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "덫(어쌔신 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "37"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 다이어뎀",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1000,
+        "median": 1000,
+        "max": 1000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "모든 저항",
+        "방어력%",
+        "시전 속도%",
+        "적중당 생명력 훔침%",
+        "정짜윤",
+        "최대 피해"
+      ],
+      "samples": [
+        {
+          "name": "래더 다이어뎀",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "최대 피해",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "7"
+            },
+            {
+              "label": "방어력%",
+              "value": "67"
+            },
+            {
+              "label": "모든 저항",
+              "value": "7"
+            },
+            {
+              "label": "정짜윤",
+              "value": "72"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=713041"
+        },
+        {
+          "name": "래더 다이어뎀",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "최대 피해",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "7"
+            },
+            {
+              "label": "방어력%",
+              "value": "67"
+            },
+            {
+              "label": "모든 저항",
+              "value": "7"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 로룬",
+      "category": "룬",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1750,
+        "median": 1750,
+        "max": 1750
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "ksum"
+      ],
+      "samples": [
+        {
+          "name": "래더 로룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1750,
+          "unitPriceP": 1750,
+          "options": [],
+          "url": null
+        },
+        {
+          "name": "래더 로룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1750,
+          "unitPriceP": 1750,
+          "options": [
+            {
+              "label": "ksum",
+              "value": "117"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=713585"
+        }
+      ]
+    },
+    {
+      "name": "래더 모너크",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1000,
+        "median": 1000,
+        "max": 1000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "미스터킴",
+        "방어력%",
+        "총 방어력"
+      ],
+      "samples": [
+        {
+          "name": "래더 모너크",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "15"
+            },
+            {
+              "label": "총 방어력",
+              "value": "171"
+            },
+            {
+              "label": "미스터킴",
+              "value": "106"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=641588"
+        },
+        {
+          "name": "래더 모너크",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1000,
+          "unitPriceP": 1000,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "15"
+            },
+            {
+              "label": "총 방어력",
+              "value": "171"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 무지개 자락 주얼(번개,렙업시)",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 500,
+        "median": 500,
+        "max": 500
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "번개 기술 피해%",
+        "적의 번개 저항-%",
+        "정짜윤"
+      ],
+      "samples": [
+        {
+          "name": "래더 무지개 자락 주얼(번개,렙업시)",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "적의 번개 저항-%",
+              "value": "4"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "5"
+            },
+            {
+              "label": "정짜윤",
+              "value": "72"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716496"
+        },
+        {
+          "name": "래더 무지개 자락 주얼(번개,렙업시)",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "적의 번개 저항-%",
+              "value": "4"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "5"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 새로워진 천상의 틈 거대 부적",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 2000,
+        "median": 2000,
+        "max": 2000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "괴물에게서 얻는 금화%",
+        "마법 피해 감소",
+        "번개 기술 피해%",
+        "번개 저항-%",
+        "생명력",
+        "정짜윤",
+        "타격 회복 속도%"
+      ],
+      "samples": [
+        {
+          "name": "래더 새로워진 천상의 틈 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "번개 저항-%",
+              "value": "70"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "15"
+            },
+            {
+              "label": "생명력",
+              "value": "57"
+            },
+            {
+              "label": "타격 회복 속도%",
+              "value": "22"
+            },
+            {
+              "label": "마법 피해 감소",
+              "value": "9"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "42"
+            },
+            {
+              "label": "정짜윤",
+              "value": "72"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=694386"
+        },
+        {
+          "name": "래더 새로워진 천상의 틈 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "번개 저항-%",
+              "value": "70"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "15"
+            },
+            {
+              "label": "생명력",
+              "value": "57"
+            },
+            {
+              "label": "타격 회복 속도%",
+              "value": "22"
+            },
+            {
+              "label": "마법 피해 감소",
+              "value": "9"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "42"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 전쟁 여행자 배틀 부츠",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 1500,
+        "median": 1500,
+        "max": 1500
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "공격자가 받는 피해",
+        "마법 아이템 발견 확률%",
+        "미스터킴",
+        "방어력%"
+      ],
+      "samples": [
+        {
+          "name": "래더 전쟁 여행자 배틀 부츠",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1500,
+          "unitPriceP": 1500,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "공격자가 받는 피해",
+              "value": "6"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "50"
+            },
+            {
+              "label": "미스터킴",
+              "value": "106"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=715949"
+        },
+        {
+          "name": "래더 전쟁 여행자 배틀 부츠",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 1500,
+          "unitPriceP": 1500,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "공격자가 받는 피해",
+              "value": "6"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "50"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "래더 로룬",
+      "category": "부적",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 1750,
+        "median": 1750,
+        "max": 1750
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "0.",
+        "5.",
+        "ksum",
+        "거래 상대방",
+        "괴물에게서 얻는 금화%",
+        "덫(어쌔신 전용)",
+        "마법 저항%",
+        "마법 피해 감소",
+        "모든 저항",
+        "받는 피해 감소%",
+        "방어력%",
+        "번개 기술 피해%",
+        "번개 저항-%",
+        "생명력",
+        "시전 속도%",
+        "적의 번개 저항-%",
+        "적중당 생명력 훔침%",
+        "정짜윤",
+        "총 방어력",
+        "최대 피해",
+        "타격 회복 속도%"
+      ],
+      "samples": [
+        {
+          "name": "래더 로룬",
+          "category": "부적",
+          "server": "악군",
+          "status": "거래중",
+          "quantity": 1,
+          "priceP": 1750,
+          "unitPriceP": 1750,
+          "options": [
+            {
+              "label": "거래 상대방",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "적의 번개 저항-%",
+              "value": "4"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "5"
+            },
+            {
+              "label": "정짜윤",
+              "value": "72"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "ksum",
+              "value": "117"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "20"
+            },
+            {
+              "label": "최대 피해",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "7"
+            },
+            {
+              "label": "방어력%",
+              "value": "67"
+            },
+            {
+              "label": "모든 저항",
+              "value": "7"
+            },
+            {
+              "label": "덫(어쌔신 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "37"
+            },
+            {
+              "label": "번개 저항-%",
+              "value": "70"
+            },
+            {
+              "label": "번개 기술 피해%",
+              "value": "15"
+            },
+            {
+              "label": "생명력",
+              "value": "57"
+            },
+            {
+              "label": "타격 회복 속도%",
+              "value": "22"
+            },
+            {
+              "label": "마법 피해 감소",
+              "value": "9"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "42"
+            },
+            {
+              "label": "총 방어력",
+              "value": "396"
+            },
+            {
+              "label": "마법 저항%",
+              "value": "36"
+            },
+            {
+              "label": "받는 피해 감소%",
+              "value": "22"
+            },
+            {
+              "label": "방어력%",
+              "value": "15"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716496"
         }
       ]
     },
@@ -967,27 +996,26 @@
       "optionLabels": [
         "#곰발지참",
         "0.",
-        "4.",
         "5.",
-        "개=",
-        "꼬모레비",
+        "ksum",
+        "거래 상대방",
         "다음",
+        "덫(어쌔신 전용)",
         "디아블로",
-        "마법 아이템 발견 확률%",
         "명중률",
-        "명중률%",
+        "모든 저항",
         "방어력%",
-        "붐블리",
+        "번개 기술 피해%",
+        "번개 저항-%",
         "생명력",
         "시전 속도%",
-        "적의 마법 저항-%",
+        "적의 번개 저항-%",
+        "적중당 생명력 훔침%",
+        "정짜윤",
         "지금 시작하면, 멤버십 PLUS",
         "쪼아",
-        "총 방어력",
-        "최대 번개 피해",
         "최대 피해",
-        "플레이디아 디아블로",
-        "피해%"
+        "플레이디아 디아블로"
       ],
       "samples": [
         {
@@ -1040,60 +1068,60 @@
               "value": "00"
             },
             {
-              "label": "시전 속도%",
-              "value": "30"
+              "label": "거래 상대방",
+              "value": "1"
             },
             {
-              "label": "피해%",
-              "value": "74"
+              "label": "적의 번개 저항-%",
+              "value": "4"
             },
             {
-              "label": "명중률%",
-              "value": "61"
+              "label": "번개 기술 피해%",
+              "value": "5"
             },
             {
-              "label": "적의 마법 저항-%",
-              "value": "18"
-            },
-            {
-              "label": "방어력%",
-              "value": "156"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "총 방어력",
-              "value": "363"
-            },
-            {
-              "label": "꼬모레비",
-              "value": "16"
-            },
-            {
-              "label": "4.",
-              "value": "80"
-            },
-            {
-              "label": "개=",
-              "value": "300"
-            },
-            {
-              "label": "붐블리",
-              "value": "62"
+              "label": "정짜윤",
+              "value": "72"
             },
             {
               "label": "5.",
               "value": "00"
             },
             {
-              "label": "최대 번개 피해",
-              "value": "70"
+              "label": "ksum",
+              "value": "117"
             },
             {
               "label": "시전 속도%",
-              "value": "28"
+              "value": "20"
+            },
+            {
+              "label": "최대 피해",
+              "value": "5"
+            },
+            {
+              "label": "적중당 생명력 훔침%",
+              "value": "7"
+            },
+            {
+              "label": "방어력%",
+              "value": "67"
+            },
+            {
+              "label": "모든 저항",
+              "value": "7"
+            },
+            {
+              "label": "덫(어쌔신 전용)",
+              "value": "1"
+            },
+            {
+              "label": "생명력",
+              "value": "37"
+            },
+            {
+              "label": "번개 저항-%",
+              "value": "70"
             }
           ],
           "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
