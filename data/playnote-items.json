@@ -1,1031 +1,229 @@
 {
   "source": "https://www.playnote.co.kr/trade/itemmarket?index=1",
   "scope": "public-listings-only",
-  "updatedAt": "2026-12-20T14:22:58.330815+00:00",
-  "listingCount": 30,
-  "itemCount": 12,
+  "updatedAt": "2026-12-20T18:46:53.094625+00:00",
+  "listingCount": 22,
+  "itemCount": 10,
   "items": [
     {
-      "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-      "category": "기타",
-      "listingCount": 8,
-      "price": {
-        "currency": "P",
-        "min": 42000,
-        "median": 46500,
-        "max": 55000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "방어력%",
-        "시야",
-        "적 처치 시 마나 회복",
-        "종말(악마술사 전용)",
-        "하늘빛",
-        "화염 기술 피해%",
-        "화염 저항%"
-      ],
-      "samples": [
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 55000,
-          "unitPriceP": 55000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "171"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "28"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "8"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716816"
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 55000,
-          "unitPriceP": 55000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "171"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "28"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "8"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 42000,
-          "unitPriceP": 42000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "185"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "20"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "6"
-            },
-            {
-              "label": "시야",
-              "value": "9"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716838"
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 42000,
-          "unitPriceP": 42000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "185"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "20"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "6"
-            },
-            {
-              "label": "시야",
-              "value": "9"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 45000,
-          "unitPriceP": 45000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "191"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "21"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "5"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716821"
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 45000,
-          "unitPriceP": 45000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "191"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "21"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "5"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 48000,
-          "unitPriceP": 48000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "196"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "23"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "10"
-            },
-            {
-              "label": "시야",
-              "value": "5"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=716829"
-        },
-        {
-          "name": "래더 아르스 알디아볼로스 신성모독 마법서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 48000,
-          "unitPriceP": 48000,
-          "options": [
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "196"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "23"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "10"
-            },
-            {
-              "label": "시야",
-              "value": "5"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 목걸이",
-      "category": "기타",
-      "listingCount": 6,
-      "price": {
-        "currency": "P",
-        "min": 7800,
-        "median": 12000,
-        "max": 16500
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "#팔라",
-        "5.",
-        "괴물에게서 얻는 금화%",
-        "냉기 저항%",
-        "눈치코치",
-        "독 저항%",
-        "마나",
-        "마나 재생%",
-        "모든 저항",
-        "받는 피해만큼 마나 회복%",
-        "번개 저항%",
-        "스킬",
-        "시전 속도%",
-        "올레(독저",
-        "올레(화저",
-        "최소 피해",
-        "패캐",
-        "화염 저항%"
-      ],
-      "samples": [
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 16500,
-          "unitPriceP": 16500,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "20"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "8"
-            },
-            {
-              "label": "모든 저항",
-              "value": "18"
-            },
-            {
-              "label": "받는 피해만큼 마나 회복%",
-              "value": "12"
-            },
-            {
-              "label": "#팔라",
-              "value": "2"
-            },
-            {
-              "label": "스킬",
-              "value": "10"
-            },
-            {
-              "label": "패캐",
-              "value": "18"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=644239"
-        },
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 16500,
-          "unitPriceP": 16500,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "20"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "8"
-            },
-            {
-              "label": "모든 저항",
-              "value": "18"
-            },
-            {
-              "label": "받는 피해만큼 마나 회복%",
-              "value": "12"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 12000,
-          "unitPriceP": 12000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "최소 피해",
-              "value": "3"
-            },
-            {
-              "label": "마나",
-              "value": "12"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "10"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "14"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "14"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "23"
-            },
-            {
-              "label": "독 저항%",
-              "value": "14"
-            },
-            {
-              "label": "#팔라",
-              "value": "2"
-            },
-            {
-              "label": "스킬",
-              "value": "10"
-            },
-            {
-              "label": "패캐",
-              "value": "14"
-            },
-            {
-              "label": "올레(화저",
-              "value": "23"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=644229"
-        },
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 12000,
-          "unitPriceP": 12000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "최소 피해",
-              "value": "3"
-            },
-            {
-              "label": "마나",
-              "value": "12"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "10"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "14"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "14"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "23"
-            },
-            {
-              "label": "독 저항%",
-              "value": "14"
-            }
-          ],
-          "url": null
-        },
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 7800,
-          "unitPriceP": 7800,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "11"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "7"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "10"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "10"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "10"
-            },
-            {
-              "label": "독 저항%",
-              "value": "26"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "37"
-            },
-            {
-              "label": "#팔라",
-              "value": "2"
-            },
-            {
-              "label": "스킬",
-              "value": "10"
-            },
-            {
-              "label": "패캐",
-              "value": "10"
-            },
-            {
-              "label": "올레(독저",
-              "value": "26"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=644226"
-        },
-        {
-          "name": "래더 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 7800,
-          "unitPriceP": 7800,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "11"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "7"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "10"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "10"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "10"
-            },
-            {
-              "label": "독 저항%",
-              "value": "26"
-            },
-            {
-              "label": "괴물에게서 얻는 금화%",
-              "value": "37"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 새로워진 칠흑의 천공 거대 부적",
+      "name": "스탠 작은 부적",
       "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 19800,
-        "median": 19800,
-        "max": 19800
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "#마깍",
-        "5.",
-        "눈치코치",
-        "마나",
-        "마법 아이템 발견 확률%",
-        "마법 저항-%",
-        "마법 피해 감소",
-        "매찬",
-        "적의 마법 저항-%",
-        "타격 회복 속도%"
-      ],
-      "samples": [
-        {
-          "name": "래더 새로워진 칠흑의 천공 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 19800,
-          "unitPriceP": 19800,
-          "options": [
-            {
-              "label": "마법 저항-%",
-              "value": "45"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "12"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "70"
-            },
-            {
-              "label": "마법 피해 감소",
-              "value": "7"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "15"
-            },
-            {
-              "label": "#마깍",
-              "value": "10"
-            },
-            {
-              "label": "매찬",
-              "value": "15"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=674644"
-        },
-        {
-          "name": "래더 새로워진 칠흑의 천공 거대 부적",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 19800,
-          "unitPriceP": 19800,
-          "options": [
-            {
-              "label": "마법 저항-%",
-              "value": "45"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "12"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "70"
-            },
-            {
-              "label": "마법 피해 감소",
-              "value": "7"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "15"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 아르스 둘메피스토스 비술 고서",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 60000,
-        "median": 60000,
-        "max": 60000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "마법 아이템 발견 확률%",
-        "명중률%",
-        "방어력%",
-        "시전 속도%",
-        "적의 마법 저항-%",
-        "피해%",
-        "하늘빛"
-      ],
-      "samples": [
-        {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 60000,
-          "unitPriceP": 60000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "30"
-            },
-            {
-              "label": "피해%",
-              "value": "96"
-            },
-            {
-              "label": "명중률%",
-              "value": "52"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "20"
-            },
-            {
-              "label": "방어력%",
-              "value": "151"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=717046"
-        },
-        {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 60000,
-          "unitPriceP": 60000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "30"
-            },
-            {
-              "label": "피해%",
-              "value": "96"
-            },
-            {
-              "label": "명중률%",
-              "value": "52"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "20"
-            },
-            {
-              "label": "방어력%",
-              "value": "151"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 안다리엘의 두개골 데몬헤드",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 1800,
-        "median": 1800,
-        "max": 1800
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "눈치코치",
-        "방어력%",
-        "적중당 생명력 훔침%"
-      ],
-      "samples": [
-        {
-          "name": "래더 안다리엘의 두개골 데몬헤드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1800,
-          "unitPriceP": 1800,
-          "options": [
-            {
-              "label": "적중당 생명력 훔침%",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "142"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=594636"
-        },
-        {
-          "name": "래더 안다리엘의 두개골 데몬헤드",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 1800,
-          "unitPriceP": 1800,
-          "options": [
-            {
-              "label": "적중당 생명력 훔침%",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "142"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "래더 작은 부적",
-      "category": "부적",
-      "listingCount": 2,
+      "listingCount": 5,
       "price": {
         "currency": "P",
         "min": 1000,
-        "median": 1000,
-        "max": 1000
+        "median": 120000,
+        "max": 120000
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
+        "#곰발지참",
+        "0.",
+        "4.",
         "5.",
-        "로젠강",
-        "번개 저항%",
-        "타격 회복 속도%"
+        "개=",
+        "꼬모레비",
+        "다음",
+        "마법 아이템 발견 확률%",
+        "명중률",
+        "명중률%",
+        "방어력%",
+        "붐블리",
+        "생명력",
+        "시전 속도%",
+        "적의 마법 저항-%",
+        "쪼아",
+        "총 방어력",
+        "최대 번개 피해",
+        "최대 피해",
+        "피해%"
       ],
       "samples": [
         {
-          "name": "래더 작은 부적",
+          "name": "스탠 작은 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "거래완료",
+          "quantity": 2,
+          "priceP": 120000,
+          "unitPriceP": 120000,
+          "options": [
+            {
+              "label": "다음",
+              "value": "20"
+            },
+            {
+              "label": "최대 피해",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "20"
+            },
+            {
+              "label": "#곰발지참",
+              "value": "2"
+            },
+            {
+              "label": "쪼아",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "30"
+            },
+            {
+              "label": "피해%",
+              "value": "74"
+            },
+            {
+              "label": "명중률%",
+              "value": "61"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "18"
+            },
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "16"
+            },
+            {
+              "label": "총 방어력",
+              "value": "363"
+            },
+            {
+              "label": "꼬모레비",
+              "value": "16"
+            },
+            {
+              "label": "4.",
+              "value": "80"
+            },
+            {
+              "label": "개=",
+              "value": "300"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            },
+            {
+              "label": "최대 번개 피해",
+              "value": "70"
+            },
+            {
+              "label": "시전 속도%",
+              "value": "28"
+            },
+            {
+              "label": "피해%",
+              "value": "79"
+            },
+            {
+              "label": "명중률%",
+              "value": "63"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "12"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
+        },
+        {
+          "name": "스탠 작은 부적",
           "category": "부적",
           "server": "악군",
           "status": "",
           "quantity": 2,
+          "priceP": 120000,
+          "unitPriceP": 120000,
+          "options": [
+            {
+              "label": "최대 피해",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "20"
+            },
+            {
+              "label": "#곰발지참",
+              "value": "2"
+            },
+            {
+              "label": "쪼아",
+              "value": "1"
+            },
+            {
+              "label": "0.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=717576"
+        },
+        {
+          "name": "스탠 작은 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 2,
+          "priceP": 120000,
+          "unitPriceP": 120000,
+          "options": [
+            {
+              "label": "최대 피해",
+              "value": "3"
+            },
+            {
+              "label": "명중률",
+              "value": "20"
+            },
+            {
+              "label": "생명력",
+              "value": "20"
+            }
+          ],
+          "url": null
+        },
+        {
+          "name": "스탠 작은 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
           "priceP": 1000,
           "unitPriceP": 1000,
           "options": [
             {
-              "label": "타격 회복 속도%",
-              "value": "5"
+              "label": "최대 번개 피해",
+              "value": "70"
             },
             {
-              "label": "번개 저항%",
-              "value": "11"
-            },
-            {
-              "label": "로젠강",
+              "label": "붐블리",
               "value": "62"
             },
             {
@@ -1033,225 +231,20 @@
               "value": "00"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=717167"
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=684148"
         },
         {
-          "name": "래더 작은 부적",
+          "name": "스탠 작은 부적",
           "category": "부적",
           "server": "악군",
           "status": "",
-          "quantity": 2,
+          "quantity": 1,
           "priceP": 1000,
           "unitPriceP": 1000,
           "options": [
             {
-              "label": "타격 회복 속도%",
-              "value": "5"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "11"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 목걸이",
-      "category": "기타",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 6000,
-        "median": 6000,
-        "max": 6000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "#네크",
-        "5.",
-        "냉기 저항%",
-        "눈치코치",
-        "독 저항%",
-        "독 지속시간 감소%",
-        "번개 저항%",
-        "시전 속도%",
-        "중감",
-        "패캐",
-        "화염 저항%",
-        "힘 올레"
-      ],
-      "samples": [
-        {
-          "name": "스탠 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 6000,
-          "unitPriceP": 6000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "17"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "17"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "25"
-            },
-            {
-              "label": "독 저항%",
-              "value": "17"
-            },
-            {
-              "label": "독 지속시간 감소%",
-              "value": "50"
-            },
-            {
-              "label": "#네크",
-              "value": "10"
-            },
-            {
-              "label": "패캐",
-              "value": "19"
-            },
-            {
-              "label": "힘 올레",
-              "value": "17"
-            },
-            {
-              "label": "중감",
-              "value": "50"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=421023"
-        },
-        {
-          "name": "스탠 목걸이",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 6000,
-          "unitPriceP": 6000,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "냉기 저항%",
-              "value": "17"
-            },
-            {
-              "label": "번개 저항%",
-              "value": "17"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "25"
-            },
-            {
-              "label": "독 저항%",
-              "value": "17"
-            },
-            {
-              "label": "독 지속시간 감소%",
-              "value": "50"
-            }
-          ],
-          "url": null
-        }
-      ]
-    },
-    {
-      "name": "스탠 지옥의 횃불(소서)",
-      "category": "부적",
-      "listingCount": 2,
-      "price": {
-        "currency": "P",
-        "min": 4200,
-        "median": 4200,
-        "max": 4200
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "#소서",
-        "5.",
-        "눈치코치",
-        "모든 능력치",
-        "모든 저항"
-      ],
-      "samples": [
-        {
-          "name": "스탠 지옥의 횃불(소서)",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 4200,
-          "unitPriceP": 4200,
-          "options": [
-            {
-              "label": "모든 능력치",
-              "value": "20"
-            },
-            {
-              "label": "모든 저항",
-              "value": "13"
-            },
-            {
-              "label": "#소서",
-              "value": "20"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=297561"
-        },
-        {
-          "name": "스탠 지옥의 횃불(소서)",
-          "category": "부적",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 4200,
-          "unitPriceP": 4200,
-          "options": [
-            {
-              "label": "모든 능력치",
-              "value": "20"
-            },
-            {
-              "label": "모든 저항",
-              "value": "13"
+              "label": "최대 번개 피해",
+              "value": "70"
             }
           ],
           "url": null
@@ -1260,45 +253,751 @@
     },
     {
       "name": "래더 아르스 둘메피스토스 비술 고서",
-      "category": "룬워드",
-      "listingCount": 1,
+      "category": "기타",
+      "listingCount": 2,
       "price": {
         "currency": "P",
-        "min": 60000,
-        "median": 60000,
-        "max": 60000
+        "min": 4780,
+        "median": 4780,
+        "max": 4780
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "4.",
+        "꼬모레비",
+        "마법 아이템 발견 확률%",
+        "명중률%",
+        "방어력%",
+        "시전 속도%",
+        "적의 마법 저항-%",
+        "총 방어력",
+        "피해%"
+      ],
+      "samples": [
+        {
+          "name": "래더 아르스 둘메피스토스 비술 고서",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 4780,
+          "unitPriceP": 4780,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "30"
+            },
+            {
+              "label": "피해%",
+              "value": "74"
+            },
+            {
+              "label": "명중률%",
+              "value": "61"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "18"
+            },
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "16"
+            },
+            {
+              "label": "총 방어력",
+              "value": "363"
+            },
+            {
+              "label": "꼬모레비",
+              "value": "16"
+            },
+            {
+              "label": "4.",
+              "value": "80"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=713757"
+        },
+        {
+          "name": "래더 아르스 둘메피스토스 비술 고서",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 4780,
+          "unitPriceP": 4780,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "30"
+            },
+            {
+              "label": "피해%",
+              "value": "74"
+            },
+            {
+              "label": "명중률%",
+              "value": "61"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "18"
+            },
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "16"
+            },
+            {
+              "label": "총 방어력",
+              "value": "363"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 거대 부적",
+      "category": "부적",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 500,
+        "median": 500,
+        "max": 500
       },
       "servers": [
         "악군"
       ],
       "optionLabels": [
         "5.",
-        "다음",
-        "디아블로",
-        "마법 아이템 발견 확률%",
-        "명중률%",
-        "방어력%",
-        "시야",
-        "시전 속도%",
-        "적 처치 시 마나 회복",
-        "적의 마법 저항-%",
-        "종말(악마술사 전용)",
-        "지금 시작하면, 멤버십 PLUS",
-        "플레이디아 디아블로",
-        "피해%",
-        "하늘빛",
-        "화염 기술 피해%",
-        "화염 저항%"
+        "괴물에게서 얻는 금화%",
+        "붐블리",
+        "숙련(야만용사 전용)"
       ],
       "samples": [
         {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
+          "name": "스탠 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "숙련(야만용사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "40"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=662087"
+        },
+        {
+          "name": "스탠 거대 부적",
+          "category": "부적",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "숙련(야만용사 전용)",
+              "value": "1"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "40"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 거인 두개골 본 비지즈",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 500,
+        "median": 500,
+        "max": 500
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "방어력",
+        "붐블리",
+        "총 방어력",
+        "홈 있음(소켓)"
+      ],
+      "samples": [
+        {
+          "name": "스탠 거인 두개골 본 비지즈",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "방어력",
+              "value": "317"
+            },
+            {
+              "label": "홈 있음(소켓)",
+              "value": "2"
+            },
+            {
+              "label": "총 방어력",
+              "value": "421"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=607299"
+        },
+        {
+          "name": "스탠 거인 두개골 본 비지즈",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 500,
+          "unitPriceP": 500,
+          "options": [
+            {
+              "label": "방어력",
+              "value": "317"
+            },
+            {
+              "label": "홈 있음(소켓)",
+              "value": "2"
+            },
+            {
+              "label": "총 방어력",
+              "value": "421"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 랄룬",
+      "category": "룬",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 300,
+        "median": 300,
+        "max": 300
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "개=",
+        "붐블리"
+      ],
+      "samples": [
+        {
+          "name": "스탠 랄룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 300,
+          "unitPriceP": 300,
+          "options": [
+            {
+              "label": "개=",
+              "value": "300"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=715191"
+        },
+        {
+          "name": "스탠 랄룬",
+          "category": "룬",
+          "server": "악군",
+          "status": "",
+          "quantity": 8,
+          "priceP": 300,
+          "unitPriceP": 300,
+          "options": [],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 수호자의 불 주얼",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 700,
+        "median": 700,
+        "max": 700
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "경험치 획득량%",
+        "괴물에게서 얻는 금화%",
+        "마법 아이템 발견 확률%",
+        "붐블리",
+        "적의 화염 저항-%",
+        "화염 기술 피해%"
+      ],
+      "samples": [
+        {
+          "name": "스탠 수호자의 불 주얼",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "화염 기술 피해%",
+              "value": "6"
+            },
+            {
+              "label": "적의 화염 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "48"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "24"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=662089"
+        },
+        {
+          "name": "스탠 수호자의 불 주얼",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 700,
+          "unitPriceP": 700,
+          "options": [
+            {
+              "label": "화염 기술 피해%",
+              "value": "6"
+            },
+            {
+              "label": "적의 화염 저항-%",
+              "value": "6"
+            },
+            {
+              "label": "경험치 획득량%",
+              "value": "4"
+            },
+            {
+              "label": "괴물에게서 얻는 금화%",
+              "value": "48"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "24"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 아르스 둘메피스토스 비술 고서",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 3000,
+        "median": 3000,
+        "max": 3000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "마법 아이템 발견 확률%",
+        "명중률%",
+        "방어력%",
+        "붐블리",
+        "시전 속도%",
+        "적의 마법 저항-%",
+        "피해%"
+      ],
+      "samples": [
+        {
+          "name": "스탠 아르스 둘메피스토스 비술 고서",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 3000,
+          "unitPriceP": 3000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "28"
+            },
+            {
+              "label": "피해%",
+              "value": "79"
+            },
+            {
+              "label": "명중률%",
+              "value": "63"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "12"
+            },
+            {
+              "label": "방어력%",
+              "value": "140"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "15"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=682440"
+        },
+        {
+          "name": "스탠 아르스 둘메피스토스 비술 고서",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 3000,
+          "unitPriceP": 3000,
+          "options": [
+            {
+              "label": "시전 속도%",
+              "value": "28"
+            },
+            {
+              "label": "피해%",
+              "value": "79"
+            },
+            {
+              "label": "명중률%",
+              "value": "63"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "12"
+            },
+            {
+              "label": "방어력%",
+              "value": "140"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "15"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 지옥파수꾼의 의지 데스 마스크",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 300,
+        "median": 300,
+        "max": 300
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "5.",
+        "방어력%",
+        "붐블리",
+        "적 처치 시 마나 회복",
+        "적의 마법 저항-%",
+        "적의 화염 저항-%"
+      ],
+      "samples": [
+        {
+          "name": "스탠 지옥파수꾼의 의지 데스 마스크",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 300,
+          "unitPriceP": 300,
+          "options": [
+            {
+              "label": "적의 마법 저항-%",
+              "value": "5"
+            },
+            {
+              "label": "적의 화염 저항-%",
+              "value": "8"
+            },
+            {
+              "label": "방어력%",
+              "value": "199"
+            },
+            {
+              "label": "적 처치 시 마나 회복",
+              "value": "4"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=625911"
+        },
+        {
+          "name": "스탠 지옥파수꾼의 의지 데스 마스크",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 300,
+          "unitPriceP": 300,
+          "options": [
+            {
+              "label": "적의 마법 저항-%",
+              "value": "5"
+            },
+            {
+              "label": "적의 화염 저항-%",
+              "value": "8"
+            },
+            {
+              "label": "방어력%",
+              "value": "199"
+            },
+            {
+              "label": "적 처치 시 마나 회복",
+              "value": "4"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 치료",
+      "category": "기타",
+      "listingCount": 2,
+      "price": {
+        "currency": "P",
+        "min": 2000,
+        "median": 2000,
+        "max": 2000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#에테데몬헤드작",
+        "5.",
+        "독 저항%",
+        "방 독저",
+        "방어력%",
+        "붐블리",
+        "총 방어력"
+      ],
+      "samples": [
+        {
+          "name": "스탠 치료",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "91"
+            },
+            {
+              "label": "독 저항%",
+              "value": "58"
+            },
+            {
+              "label": "총 방어력",
+              "value": "401"
+            },
+            {
+              "label": "#에테데몬헤드작",
+              "value": "401"
+            },
+            {
+              "label": "방 독저",
+              "value": "58"
+            },
+            {
+              "label": "붐블리",
+              "value": "62"
+            },
+            {
+              "label": "5.",
+              "value": "00"
+            }
+          ],
+          "url": "https://www.playnote.co.kr/trade/itemdetail?index=625918"
+        },
+        {
+          "name": "스탠 치료",
+          "category": "기타",
+          "server": "악군",
+          "status": "",
+          "quantity": 1,
+          "priceP": 2000,
+          "unitPriceP": 2000,
+          "options": [
+            {
+              "label": "방어력%",
+              "value": "91"
+            },
+            {
+              "label": "독 저항%",
+              "value": "58"
+            },
+            {
+              "label": "총 방어력",
+              "value": "401"
+            }
+          ],
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "스탠 작은 부적",
+      "category": "룬워드",
+      "listingCount": 1,
+      "price": {
+        "currency": "P",
+        "min": 120000,
+        "median": 120000,
+        "max": 120000
+      },
+      "servers": [
+        "악군"
+      ],
+      "optionLabels": [
+        "#곰발지참",
+        "0.",
+        "4.",
+        "5.",
+        "개=",
+        "꼬모레비",
+        "다음",
+        "디아블로",
+        "마법 아이템 발견 확률%",
+        "명중률",
+        "명중률%",
+        "방어력%",
+        "붐블리",
+        "생명력",
+        "시전 속도%",
+        "적의 마법 저항-%",
+        "지금 시작하면, 멤버십 PLUS",
+        "쪼아",
+        "총 방어력",
+        "최대 번개 피해",
+        "최대 피해",
+        "플레이디아 디아블로",
+        "피해%"
+      ],
+      "samples": [
+        {
+          "name": "스탠 작은 부적",
           "category": "룬워드",
           "server": "악군",
           "status": "거래완료",
-          "quantity": 1,
-          "priceP": 60000,
-          "unitPriceP": 60000,
+          "quantity": 2,
+          "priceP": 120000,
+          "unitPriceP": 120000,
           "options": [
             {
               "label": "지금 시작하면, 멤버십 PLUS",
@@ -1317,293 +1016,23 @@
               "value": "20"
             },
             {
-              "label": "시전 속도%",
-              "value": "30"
-            },
-            {
-              "label": "피해%",
-              "value": "96"
-            },
-            {
-              "label": "명중률%",
-              "value": "52"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "20"
-            },
-            {
-              "label": "방어력%",
-              "value": "151"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "하늘빛",
+              "label": "최대 피해",
               "value": "3"
             },
             {
-              "label": "5.",
-              "value": "00"
-            },
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "171"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "28"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "185"
-            },
-            {
-              "label": "화염 저항%",
+              "label": "명중률",
               "value": "20"
             },
             {
-              "label": "적 처치 시 마나 회복",
-              "value": "6"
-            },
-            {
-              "label": "시야",
-              "value": "9"
-            },
-            {
-              "label": "방어력%",
-              "value": "191"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "21"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
-        }
-      ]
-    },
-    {
-      "name": "래더 아르스 둘메피스토스 비술 고서",
-      "category": "부적",
-      "listingCount": 1,
-      "price": {
-        "currency": "P",
-        "min": 60000,
-        "median": 60000,
-        "max": 60000
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "5.",
-        "다음",
-        "마법 아이템 발견 확률%",
-        "명중률%",
-        "방어력%",
-        "시야",
-        "시전 속도%",
-        "적 처치 시 마나 회복",
-        "적의 마법 저항-%",
-        "종말(악마술사 전용)",
-        "피해%",
-        "하늘빛",
-        "화염 기술 피해%",
-        "화염 저항%"
-      ],
-      "samples": [
-        {
-          "name": "래더 아르스 둘메피스토스 비술 고서",
-          "category": "부적",
-          "server": "악군",
-          "status": "거래완료",
-          "quantity": 1,
-          "priceP": 60000,
-          "unitPriceP": 60000,
-          "options": [
-            {
-              "label": "다음",
+              "label": "생명력",
               "value": "20"
             },
             {
-              "label": "시전 속도%",
-              "value": "30"
+              "label": "#곰발지참",
+              "value": "2"
             },
             {
-              "label": "피해%",
-              "value": "96"
-            },
-            {
-              "label": "명중률%",
-              "value": "52"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "20"
-            },
-            {
-              "label": "방어력%",
-              "value": "151"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "16"
-            },
-            {
-              "label": "하늘빛",
-              "value": "3"
-            },
-            {
-              "label": "5.",
-              "value": "00"
-            },
-            {
-              "label": "화염 기술 피해%",
-              "value": "25"
-            },
-            {
-              "label": "종말(악마술사 전용)",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "171"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "28"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "7"
-            },
-            {
-              "label": "시야",
-              "value": "8"
-            },
-            {
-              "label": "방어력%",
-              "value": "185"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "20"
-            },
-            {
-              "label": "적 처치 시 마나 회복",
-              "value": "6"
-            },
-            {
-              "label": "시야",
-              "value": "9"
-            },
-            {
-              "label": "방어력%",
-              "value": "191"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "21"
-            },
-            {
-              "label": "시야",
-              "value": "5"
-            },
-            {
-              "label": "방어력%",
-              "value": "196"
-            },
-            {
-              "label": "화염 저항%",
-              "value": "23"
-            }
-          ],
-          "url": "https://www.playnote.co.kr/trade/itemmarket?index=1"
-        }
-      ]
-    },
-    {
-      "name": "래더 영혼(방패)",
-      "category": "부적",
-      "listingCount": 1,
-      "price": {
-        "currency": "P",
-        "min": 500,
-        "median": 500,
-        "max": 500
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "#마깍",
-        "0.",
-        "5.",
-        "거래 상대방",
-        "눈치코치",
-        "로젠강",
-        "마나",
-        "마나 재생%",
-        "마법 아이템 발견 확률%",
-        "마법 저항-%",
-        "마법 피해 감소",
-        "마법 흡수",
-        "매찬",
-        "모든 저항",
-        "받는 피해만큼 마나 회복%",
-        "번개 저항%",
-        "시전 속도%",
-        "적의 마법 저항-%",
-        "총 방어력",
-        "타격 회복 속도%"
-      ],
-      "samples": [
-        {
-          "name": "래더 영혼(방패)",
-          "category": "부적",
-          "server": "악군",
-          "status": "거래완료",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "35"
-            },
-            {
-              "label": "마나",
-              "value": "106"
-            },
-            {
-              "label": "마법 흡수",
-              "value": "6"
-            },
-            {
-              "label": "총 방어력",
-              "value": "144"
-            },
-            {
-              "label": "거래 상대방",
+              "label": "쪼아",
               "value": "1"
             },
             {
@@ -1611,15 +1040,47 @@
               "value": "00"
             },
             {
-              "label": "타격 회복 속도%",
-              "value": "5"
+              "label": "시전 속도%",
+              "value": "30"
             },
             {
-              "label": "번개 저항%",
-              "value": "11"
+              "label": "피해%",
+              "value": "74"
             },
             {
-              "label": "로젠강",
+              "label": "명중률%",
+              "value": "61"
+            },
+            {
+              "label": "적의 마법 저항-%",
+              "value": "18"
+            },
+            {
+              "label": "방어력%",
+              "value": "156"
+            },
+            {
+              "label": "마법 아이템 발견 확률%",
+              "value": "16"
+            },
+            {
+              "label": "총 방어력",
+              "value": "363"
+            },
+            {
+              "label": "꼬모레비",
+              "value": "16"
+            },
+            {
+              "label": "4.",
+              "value": "80"
+            },
+            {
+              "label": "개=",
+              "value": "300"
+            },
+            {
+              "label": "붐블리",
               "value": "62"
             },
             {
@@ -1627,113 +1088,15 @@
               "value": "00"
             },
             {
-              "label": "마법 저항-%",
-              "value": "45"
-            },
-            {
-              "label": "타격 회복 속도%",
-              "value": "12"
-            },
-            {
-              "label": "적의 마법 저항-%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
+              "label": "최대 번개 피해",
               "value": "70"
             },
             {
-              "label": "마법 피해 감소",
-              "value": "7"
-            },
-            {
-              "label": "마법 아이템 발견 확률%",
-              "value": "15"
-            },
-            {
-              "label": "#마깍",
-              "value": "10"
-            },
-            {
-              "label": "매찬",
-              "value": "15"
-            },
-            {
-              "label": "눈치코치",
-              "value": "168"
-            },
-            {
               "label": "시전 속도%",
-              "value": "10"
-            },
-            {
-              "label": "마나",
-              "value": "20"
-            },
-            {
-              "label": "마나 재생%",
-              "value": "8"
-            },
-            {
-              "label": "모든 저항",
-              "value": "18"
-            },
-            {
-              "label": "받는 피해만큼 마나 회복%",
-              "value": "12"
+              "value": "28"
             }
           ],
-          "url": "https://www.playnote.co.kr/trade/itemdetail?index=717167"
-        }
-      ]
-    },
-    {
-      "name": "래더 영혼(방패)",
-      "category": "기타",
-      "listingCount": 1,
-      "price": {
-        "currency": "P",
-        "min": 500,
-        "median": 500,
-        "max": 500
-      },
-      "servers": [
-        "악군"
-      ],
-      "optionLabels": [
-        "마나",
-        "마법 흡수",
-        "시전 속도%",
-        "총 방어력"
-      ],
-      "samples": [
-        {
-          "name": "래더 영혼(방패)",
-          "category": "기타",
-          "server": "악군",
-          "status": "",
-          "quantity": 1,
-          "priceP": 500,
-          "unitPriceP": 500,
-          "options": [
-            {
-              "label": "시전 속도%",
-              "value": "35"
-            },
-            {
-              "label": "마나",
-              "value": "106"
-            },
-            {
-              "label": "마법 흡수",
-              "value": "6"
-            },
-            {
-              "label": "총 방어력",
-              "value": "144"
-            }
-          ],
-          "url": null
+          "url": "https://www.playnote.co.kr/customer/noticedetail?Index=5"
         }
       ]
     }
