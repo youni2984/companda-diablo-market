@@ -1,8 +1,6 @@
 name: Sync Playnote Public D2R Items
 
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
